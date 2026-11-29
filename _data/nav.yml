@@ -3,17 +3,29 @@
 - title: about
   url: /about/
   children:
+    - title: career / education
+      url: /about/experience/
+    - title: societies / committees
+      url: /about/service/
+    - title: awards
+      url: /about/awards/
     - title: lab members
-      url: /lab-members/
+      url: /about/lab-members/
+    - title: contact
+      url: /about/contact/
 - title: research
   url: /research/
   children:
-    - title: topics
-      url: /research/#topics
+    - title: bedrock rivers
+      url: /research/bedrock-rivers/
+    - title: high-definition topography
+      url: /research/high-definition-topography/
+    - title: geoarchaeology
+      url: /research/geoarchaeology/
     - title: grants
-      url: /research/#grants
+      url: /research/grants/
     - title: reviews
-      url: /research/#reviews
+      url: /research/reviews/
 - title: publications
   url: /publications/
   children:
@@ -27,14 +39,12 @@
   url: /education/
   children:
     - title: lectures
-      url: /education/#lectures
-    - title: thesis reviews
-      url: /education/#theses
+      url: /education/lectures/
+    - title: thesis
+      url: /education/thesis/
     - title: outreach
-      url: /education/#outreach
+      url: /education/outreach/
 - title: photographs
   url: /photographs/
 - title: misc
   url: /misc/
-- title: contact
-  url: /contact/

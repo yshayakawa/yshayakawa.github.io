@@ -12,6 +12,21 @@
 .pcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .pcard a { display: block; }
 
+/* cards: short items (e.g. possible master research themes) with a link to the related page */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; margin: 1em 0 2em; }
+.card { border: 1px solid #ddd; border-left: 6px solid #f71c54; background: #fafafa; padding: 12px 16px; display: flex; flex-direction: column; }
+.card p { margin: .35em 0 0; }
+.card p:first-child { margin-top: 0; font-weight: bold; line-height: 1.45; }
+.card p:nth-child(2) { color: #555; font-size: .93em; }
+.card p:last-child:not(:nth-child(2)) { margin-top: auto; padding-top: .7em; font-size: .88em; }
+.card p:last-child a { display: inline-block; padding: 2px 10px; border: 1px solid #f71c54; border-radius: 3px; color: #f71c54; text-decoration: none; }
+.card p:last-child a:hover { background: #f71c54; color: #fff; }
+
+/* index pages of a section: list of sub pages */
+.sublist { list-style: none; padding-left: 0; margin: 1em 0 2em; }
+.sublist li { padding: .55em 0 .55em 14px; border-left: 6px solid #f71c54; margin: 0 0 8px; background: #fafafa; }
+.sublist li a { font-weight: bold; }
+
 /* publication pages: conspicuous year headings, serial numbers (newest = largest) */
 .pubs h2 { font-size: 20px; margin-top: 44px; }
 .pubs h3 { margin: 2em 0 .7em; padding: 6px 14px; font-size: 1.3em; font-weight: bold; color: #fff; background: #777; border-left: 10px solid #f71c54; border-bottom: 0; }

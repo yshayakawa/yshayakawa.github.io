@@ -33,7 +33,7 @@
     <ul>
       {% for item in site.data.nav %}
       {% assign act = false %}
-      {% if item.url == base %}{% assign act = true %}{% endif %}
+      {% if item.url == base %}{% assign act = true %}{% elsif item.url != '/' and base contains item.url %}{% assign act = true %}{% endif %}
       {% for c in item.children %}{% if c.url == base %}{% assign act = true %}{% endif %}{% endfor %}
       {% if item.url == '/' %}{% assign href = '/' %}{% else %}{% assign href = pre | append: item.url %}{% endif %}
       <li{% if act %} class="active"{% endif %}>
