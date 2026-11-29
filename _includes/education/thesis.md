@@ -19,11 +19,11 @@
 - TAKAHASHI, Yasuo (高橋康夫) (2024.12, 論文博士) The contribution of rural natural capital to quality of life of urban-to-rural migrants: combined empirical evidence from national- and municipality-scale studies in Japan using social surveys and geospatial analyses (地域の自然資本による，地方移住者の生活の質向上効果：日本全国および市町村規模の社会調査と地理空間情報解析を用いた統合的実証研究). 北海道大学環境科学院環境起学専攻（主査：渡邉悌二）
 - ACHARYA, Anushilan (2024.09) An integrated analysis of snow and ice avalanche hazards in the Annapurna Conservation Area, Nepal Himalaya (ネパール，アンナプルナ保全地域における雪崩ハザードの統合的分析). 北海道大学環境科学院環境起学専攻（主査：渡邉悌二）
 - MUTIMBA, Kawisha (2024.09) Developing a comprehensive framework for sustainable mine closure practices in the Copperbelt Province, Zambia (ザンビア，カッパーベルト州における持続可能な鉱山閉鎖の実行のための包括的枠組みの開発). 北海道大学環境科学院環境起学専攻（主査：渡邉悌二）
-- SUPE, Hitesh (2024.09)
+- SUPE, Hitesh (2024.09) Sustainable Energy Transitions: Analyzing Agriculture Land-Water-Solar Energy Nexus (インドの持続可能なエネルギー転換：農地・水・太陽エネルギーネクサスの分析). 北海道大学環境科学院環境起学専攻（主査：Ram Avtar）
 - KOBAYASHI, Yusuke (小林勇介) (2024.03, 論文博士) Long-term three-dimensional analyses of trail degradation and a proposed new partnership-based management framework for Daisetsuzan National Park, Japan (大雪山国立公園における登山道荒廃の長期3次元解析と新たなパートナーシップ管理フレームワークの提言). 北海道大学環境科学院環境起学専攻（主査：渡辺悌二）
 - BHATTARAI, Nabin (2024.03, 論文博士) Studies on addressing challenges and enhancing community engagement in REDD+ implementation in Nepal and India (ネパールおよびインドにおけるREDD+実施に関わる課題への取り組みとコミュニティ参画の強化に関する研究). 北海道大学環境科学院環境起学専攻（主査：渡辺悌二）
 - GRONEWOLD, Nathanial Bernard (2023.09) Comparative studies on recovery histories and conservation strategy for Grus japonensis and Grus americana (タンチョウおよびアメリカ・シロヅルの回復史と保全戦略に関する比較研究). 北海道大学環境科学院環境起学専攻（主査：渡辺悌二）
-- XIAO, Juan (2023.09)
+- XIAO, Juan (2023.09) Enhancing crop monitoring using unmanned aerial vehicle (UAV) images and deep learning (ドローン画像とディープラーニングを用いた作物モニタリングの強化). 北海道大学環境科学院環境起学専攻（主査：Ram Avtar）
 - WANG, Ting (王 婷) (2022.12) Recreational impacts on unmanaged campsites in Daisetsuzan National Park and suitable management strategy to enhance site sustainability (大雪山国立公園の野営指定地におけるレクリエーションの影響と持続可能性を高めるための適切な管理戦略). 北海道大学環境科学院環境起学専攻（主査：渡邉悌二）
 - THAPA, Bhabana (2022.12, 論文博士) Flood risk mitigation by inundation mapping and socioeconomic analyses in two river basins of Nepal (ネパールの2つの河川流域における浸水域予測地図作成と社会経済分析による洪水リスク軽減). 北海道大学環境科学院環境起学専攻（主査：渡辺悌二）
 - RAJ, Raveena (2022.09) An environmental assessment of gully erosion susceptibility in Chambal ravines of India: Geospatial and machine learning based approach (インド・チャンバル渓谷におけるガリー侵食の起こりやすさの環境評価：地理空間情報および機械学習によるアプローチ). 北海道大学環境科学院環境起学専攻（主査：Ram AVTAR）
@@ -33,11 +33,11 @@
 - LIANG, Chang (常 亮) (2019.12) [Protected area-people connectivity in Qinling Zhongnanshan UNESCO Global Geopark, China](http://hdl.handle.net/2115/76627) (中国，秦嶺・終南山ユネスコ世界ジオパークにおける保護地域と人の結合性). 北海道大学環境科学院環境起学専攻（主査：渡辺悌二）
 - HECHT, Hagar (2018.03) Analysis of factors controlling erosion rates on a global scale using DEMs and GIS. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - ZAHRA, Tuba (2017.03) Spatial distribution and formation of fluvial knickzones in central Japan extracted using multi-resolution Digital Elevation Models (DEMs) and GIS-based tools. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
-- 岡谷隆基 (2017.03) 災害・環境解析のためのリモートセンシング能動型センサの応用. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
+- 岡谷隆基 (2017.03) [災害・環境解析のためのリモートセンシング能動型センサの応用](https://doi.org/10.15083/00077338). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - SI, Ruochen (2016.09) Collaborative mobile map collaging for local knowledge sharing. 東京大学新領域創成科学研究科社会文化環境学専攻（主査：有川正俊）
 - PAUDEL, Uttam (2016.09) Landslide susceptibility assessment using machine leraning with emphasis on scaling and topographic representation issues. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - CHEN, Hao (2016.09) Geomorphological and geoenvironmental approaches for evaluating karst terrain in Guizhou Province, China. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
-- 佐藤 李菜 (2016.03) 機械学習を用いた内水氾濫による浸水リスク評価手法の構築. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
+- 佐藤 李菜 (2016.03) [機械学習を用いた内水氾濫による浸水リスク評価手法の構築](https://doi.org/10.15083/00073962). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - DOU, Jie (2015.12) Evaluation of landslide inventory, classification and susceptibility assessment based on case studies in Japan and China in varying geoenvironments. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - CHEN, Chi-Wen (2015.09) Evaluation of rainfall-induced mass movements and sediment yields in Taiwan. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - YUNUS, Ali Pulpadan (2014.09) Morphometric analysis of drainage basins in the Western Arabian Peninsula in relation to geomorphic processes and lithologic control. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
@@ -45,7 +45,7 @@
 
 ### 副指導（非公式）
 
-- 伊藤有加 (2013.03) 地盤情報データベースの解析に基づく大阪盆地の上部更新統ー完新統の形成と地形発達. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
+- 伊藤有加 (2013.03) [地盤情報データベースの解析に基づく大阪盆地の上部更新統ー完新統の形成と地形発達](http://hdl.handle.net/2261/56917). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 
 ## master theses 修士論文
 
@@ -130,3 +130,5 @@
 - 落合 翔 (2010.03) 日本の扇状地とその上流域における地形特性値間の関係の分析. 東京大学理学部地球惑星環境学科（主査：小口 高）
 - 水鳥未那人 (2009.03) レーザースキャナを用いた岩石の風化過程とその規定要因に関する研究. 東京大学理学部地球惑星環境学科（主査：小口 高）
 - 森岡卓哉 (2006.03) ニックゾーンの前後における地形の傾斜の変化. 東京大学理学部地球惑星環境学科（主査：小口 高）
+
+{% include education/thesis-assets.html %}
