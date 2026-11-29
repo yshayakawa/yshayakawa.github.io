@@ -26,7 +26,7 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 <span class="ja">地形学、地考古学、空間情報解析を中心に、自然地理学や地球科学、空間情報科学に関するさまざまな研究を行っています。</span>
 
-[more &raquo;]({{ '/research/' | relative_url }})
+[more &raquo;]({{ '/en/research/' | relative_url }})
 
 ## updates
 
@@ -37,4 +37,4 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 060-0810 札幌市北区北10条西5丁目 北海道大学 地球環境科学研究院<br>
 N10W5 Kita-ku, Sapporo, Hokkaido 060-0810, Japan<br>
-[map and contact form &raquo;]({{ '/contact/' | relative_url }})
+[map and contact form &raquo;]({{ '/en/about/contact/' | relative_url }})
