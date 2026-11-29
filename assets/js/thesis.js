@@ -1,14 +1,15 @@
 /* Thesis page: turns each Markdown list item
      NAME (YYYY.MM[, note]) Title. Affiliation (Chief examiner: X)
-   into a row with a date column, name, title, affiliation and chips.
+   into a row with a date column, name, title, affiliation and chips,
+   and adds a one-line menu that jumps to each H2 section.
    Edit the Markdown only; this script just changes how it is shown. */
 (function () {
   var main = document.getElementById('container');
   if (!main) return;
   var ja = (document.documentElement.lang || '').indexOf('ja') === 0;
   var L = ja
-    ? { sup: '主査', filter: '絞り込み（名前・題目・年）', n: '件', dis: '論文博士', inJa: '日本語' }
-    : { sup: 'Chief', filter: 'Filter by name, title or year', n: '', dis: 'dissertation-only', inJa: 'in Japanese' };
+    ? { sup: '主査', n: '件', dis: '論文博士', inJa: '日本語' }
+    : { sup: 'Chief', n: '', dis: 'dissertation-only', inJa: 'in Japanese' };
   var AFF = /\.\s+(?=(?:Division of|Dept\.|Graduate School|北海道大学|東京大学))/;
   var items = [];
 
@@ -31,9 +32,9 @@
     title = title.replace(/\s*\[in Japanese\]/, '');
     var hu = /Hokkaido|北海道/.test(aff), ut = /Tokyo|東京/.test(aff);
     var chips = '';
-    if (isJa) chips += '<span class="th-chip ja">' + L.inJa + '</span>';
-    if (/dissertation-only|論文博士/.test(note)) chips += '<span class="th-chip doc">' + L.dis + '</span>';
-    if (sup) chips += '<span class="th-chip sup">' + L.sup + ': ' + sup + '</span>';
+    if (isJa) chips += '<span class="th-chip">' + L.inJa + '</span>';
+    if (/dissertation-only|論文博士/.test(note)) chips += '<span class="th-chip">' + L.dis + '</span>';
+    if (sup) chips += '<span class="th-chip">' + L.sup + ': ' + sup + '</span>';
     var meta = aff ? '<div class="th-meta">' + aff + '</div>' : '';
     var d = document.createElement('div');
     d.className = 'th-date'; d.innerHTML = '<b>' + year + '</b><small>.' + mon + '</small>';
@@ -65,18 +66,16 @@
     if (h) { var s = document.createElement('span'); s.className = 'thcount'; s.textContent = n + L.n; h.appendChild(s); }
   });
 
-  if (!items.length) return;
-  var box = document.createElement('div');
-  box.className = 'thfilter';
-  box.innerHTML = '<input type="search" placeholder="' + L.filter + '" aria-label="' + L.filter + '"><small></small>';
-  main.insertBefore(box, main.querySelector('h2'));
-  var inp = box.querySelector('input'), cnt = box.querySelector('small');
-  inp.addEventListener('input', function () {
-    var q = inp.value.trim().toLowerCase(), shown = 0;
-    items.forEach(function (li) {
-      var ok = !q || li.textContent.toLowerCase().indexOf(q) >= 0;
-      li.classList.toggle('hide', !ok); if (ok) shown++;
+  var h2s = main.querySelectorAll('h2');
+  if (h2s.length > 1) {
+    var nav = document.createElement('div');
+    nav.className = 'thmenu';
+    Array.prototype.forEach.call(h2s, function (h, i) {
+      h.id = 'th-sec' + (i + 1);
+      var a = document.createElement('a');
+      a.href = '#' + h.id; a.textContent = h.textContent.trim();
+      nav.appendChild(a);
     });
-    cnt.textContent = q ? shown + ' / ' + items.length : '';
-  });
+    main.insertBefore(nav, h2s[0]);
+  }
 })();

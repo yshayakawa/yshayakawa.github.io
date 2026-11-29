@@ -1,7 +1,9 @@
 /* thesis list: each Markdown list item becomes a row (built by assets/js/thesis.js) */
-.thfilter { margin: 0 0 1.2em; }
-.thfilter input { width: 100%; max-width: 420px; padding: 7px 10px; border: 1px solid #bbb; font: inherit; }
-.thfilter small { margin-left: .8em; color: #777; }
+#container h2, #container h3 { font-weight: bold; }
+.thmenu { margin: 0 0 1.4em; line-height: 1.6; }
+.thmenu a { text-decoration: none; font-weight: bold; }
+.thmenu a:hover { text-decoration: underline; }
+.thmenu a + a::before { content: "\FF5C"; display: inline-block; margin: 0 .7em; color: #aaa; font-weight: normal; }
 ul.thlist { list-style: none; margin: .6em 0 2em; padding: 0; border-top: 1px solid #e3e3e3; }
 ul.thlist > li.th { display: grid; grid-template-columns: 4.2em 1fr; gap: 0 14px; padding: 10px 4px 10px 0; border-bottom: 1px solid #e3e3e3; margin: 0; }
 ul.thlist > li.th::before { content: none; }
@@ -9,16 +11,12 @@ ul.thlist > li.th::before { content: none; }
 .th-date b { display: block; font-size: 1.25em; color: #333; min-height: 1.1em; }
 .th-date small { color: #888; font-size: .8em; }
 .th-body { min-width: 0; border-left: 4px solid #ccc; padding-left: 12px; }
-li.th.hu .th-body { border-left-color: #f71c54; }
-li.th.ut .th-body { border-left-color: #2a6fb0; }
+li.th.hu .th-body { border-left-color: #23651C; }
+li.th.ut .th-body { border-left-color: #0B8BEE; }
 .th-top { font-size: .92em; color: #444; }
 .th-name { font-weight: bold; color: #222; }
 .th-title { margin: .15em 0 .25em; line-height: 1.45; overflow-wrap: anywhere; }
 .th-meta { font-size: .82em; color: #777; line-height: 1.5; }
 .th-chip { display: inline-block; padding: 0 7px; margin-left: .5em; border: 1px solid #bbb; border-radius: 10px; font-size: .85em; color: #555; background: #f6f6f6; white-space: nowrap; }
-.th-chip.sup { border-color: #e9a3b3; background: #fdeef2; color: #a3123a; }
-.th-chip.ja { border-color: #c8c8c8; background: #f0f0f0; }
-.th-chip.doc { border-color: #a9c4e0; background: #eaf2fa; color: #1d4f85; }
 h2 .thcount, h3 .thcount { font-size: .65em; font-weight: normal; color: #888; margin-left: .6em; }
-li.th.hide { display: none; }
 @media (max-width: 560px) { ul.thlist > li.th { grid-template-columns: 3.3em 1fr; gap: 0 8px; } }
