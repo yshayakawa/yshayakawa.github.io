@@ -79,3 +79,14 @@
     main.insertBefore(nav, h2s[0]);
   }
 })();
+
+
+/* open all thesis links in a new tab */
+(function(){
+  document.querySelectorAll('ul.thlist a[href], li.th a[href]').forEach(function(a){
+    var h=a.getAttribute('href')||'';
+    if(h.charAt(0)==='#')return;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+  });
+})();
