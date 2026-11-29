@@ -7,9 +7,9 @@
   if (!main) return;
   var ja = (document.documentElement.lang || '').indexOf('ja') === 0;
   var L = ja
-    ? { hu: '北海道大学', ut: '東京大学', sup: '主査', filter: '絞り込み（名前・題目・年）', n: '件', dis: '論文博士', inJa: '日本語', unit: '' }
-    : { hu: 'Hokkaido Univ.', ut: 'Univ. of Tokyo', sup: 'Chief', filter: 'Filter by name, title or year', n: '', dis: 'dissertation-only', inJa: 'in Japanese', unit: '' };
-  var AFF = /\.? ?(?=(?:Division of|Dept\.|Graduate School|北海道大学|東京大学))/g;
+    ? { sup: '主査', filter: '絞り込み（名前・題目・年）', n: '件', dis: '論文博士', inJa: '日本語' }
+    : { sup: 'Chief', filter: 'Filter by name, title or year', n: '', dis: 'dissertation-only', inJa: 'in Japanese' };
+  var AFF = /\.\s+(?=(?:Division of|Dept\.|Graduate School|北海道大学|東京大学))/;
   var items = [];
 
   function build(li) {
@@ -18,14 +18,14 @@
     if (!m) return;
     var name = m[1], year = m[2], mon = m[3], note = m[4], rest = m[5];
     var title = rest, aff = '', sup = '';
-    var ks = [], r, re = new RegExp(AFF.source, 'g');
-    while ((r = re.exec(rest)) !== null) { if (r[0] !== '') ks.push(r); if (r.index === re.lastIndex) re.lastIndex++; }
-    if (ks.length) {
-      var k = ks[ks.length - 1];
-      title = rest.slice(0, k.index).replace(/\.\s*$/, '');
-      aff = rest.slice(k.index).replace(/^\.?\s*/, '');
+    var k = rest.match(AFF);
+    if (k) {
+      title = rest.slice(0, k.index);
+      aff = rest.slice(k.index + k[0].length);
       var sm = aff.match(/\s*[（(](?:Chief examiner|主査)[:：]\s*([^）)]+)[）)]\s*$/);
       if (sm) { sup = sm[1]; aff = aff.slice(0, sm.index); }
+    } else {
+      title = rest.replace(/\.\s*$/, '');
     }
     var isJa = /\[in Japanese\]/.test(title);
     title = title.replace(/\s*\[in Japanese\]/, '');
@@ -69,8 +69,7 @@
   var box = document.createElement('div');
   box.className = 'thfilter';
   box.innerHTML = '<input type="search" placeholder="' + L.filter + '" aria-label="' + L.filter + '"><small></small>';
-  var first = main.querySelector('h2');
-  main.insertBefore(box, first);
+  main.insertBefore(box, main.querySelector('h2'));
   var inp = box.querySelector('input'), cnt = box.querySelector('small');
   inp.addEventListener('input', function () {
     var q = inp.value.trim().toLowerCase(), shown = 0;
