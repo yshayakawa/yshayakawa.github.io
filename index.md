@@ -31,17 +31,10 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 ## updates
 
 - Research blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/)
-
-## links
-
-- [Environmental Geography / 環境地理学分野](https://envgeo.ees.hokudai.ac.jp/)
-- [Faculty of Environmental Earth Science / 地球環境科学研究院](https://www.ees.hokudai.ac.jp/index.php?easiestml_lang=en)
-- [Hokkaido University / 北海道大学](https://www.global.hokudai.ac.jp/)
-- [Geomorphology (Elsevier)](https://www.sciencedirect.com/journal/geomorphology)
-- CV (PDF, 2017-01): [CV_hayakawa_170123.pdf]({{ '/assets/files/CV_hayakawa_170123.pdf' | relative_url }})
+- Lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/)
 
 ## contact
 
 060-0810 札幌市北区北10条西5丁目 北海道大学 地球環境科学研究院<br>
 N10W5 Kita-ku, Sapporo, Hokkaido 060-0810, Japan<br>
-[address, map and contact form &raquo;]({{ '/contact/' | relative_url }})
+[map and contact form &raquo;]({{ '/contact/' | relative_url }})
