@@ -6,7 +6,7 @@ lang: en
 lang_dir: en
 ---
 
-Doctoral and master theses that I have supervised or reviewed (as chief or co-reviewer). Titles that are in Japanese are marked “[in Japanese]”.
+Doctoral and master theses that I have supervised or reviewed (as chief or co-reviewer). 
 
 ## doctoral theses
 
@@ -17,7 +17,7 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 - ADAMS, Lukman Boakye (2025.09) Assessment of the effects of anthropogenic activities on forest resources using remote sensing and GIS: A case study of the Atewa Range Forest Reserve in Ghana. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - MUHAMMAD ZULHILMI, Abdul Azim (2025.09) Advancing the use of immersive VR in geoscience: Virtual landslide fieldwork for research and education. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - FAISAL, B. M. Refat (2024.03) Geospatial analysis on multiscale geomorphic processes and sediment connectivity in the Brahmaputra River basin. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 小倉拓郎 (2021.03) Model construction of regional environmental understanding using high-definition topographic data. Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
+- OGURA, Takuro (2021.03) Model construction of regional environmental understanding using high-definition topographic data. Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
 
 ### Co-examiner / co-supervisor
 
@@ -41,11 +41,11 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 - LIANG, Chang (2019.12) [Protected area-people connectivity in Qinling Zhongnanshan UNESCO Global Geopark, China](http://hdl.handle.net/2115/76627). Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University (Chief examiner: Teiji Watanabe)
 - HECHT, Hagar (2018.03) Analysis of factors controlling erosion rates on a global scale using DEMs and GIS. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 - ZAHRA, Tuba (2017.03) Spatial distribution and formation of fluvial knickzones in central Japan extracted using multi-resolution Digital Elevation Models (DEMs) and GIS-based tools. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
-- 岡谷隆基 (2017.03) 災害・環境解析のためのリモートセンシング能動型センサの応用 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
+- OKAYA, Takaki (2017.03) [災害・環境解析のためのリモートセンシング能動型センサの応用](https://doi.org/10.15083/00077338) [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi) 
 - SI, Ruochen (2016.09) Collaborative mobile map collaging for local knowledge sharing. Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Masatoshi Arikawa)
 - PAUDEL, Uttam (2016.09) Landslide susceptibility assessment using machine leraning with emphasis on scaling and topographic representation issues. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 - CHEN, Hao (2016.09) Geomorphological and geoenvironmental approaches for evaluating karst terrain in Guizhou Province, China. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
-- 佐藤 李菜 (2016.03) 機械学習を用いた内水氾濫による浸水リスク評価手法の構築 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
+- SATO, Rina (2016.03) [Method for evaluating the risk of inundation inside the levee using machine learning](https://doi.org/10.15083/00073962) [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi) 
 - DOU, Jie (2015.12) Evaluation of landslide inventory, classification and susceptibility assessment based on case studies in Japan and China in varying geoenvironments. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 - CHEN, Chi-Wen (2015.09) Evaluation of rainfall-induced mass movements and sediment yields in Taiwan. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 - YUNUS, Ali Pulpadan (2014.09) Morphometric analysis of drainage basins in the Western Arabian Peninsula in relation to geomorphic processes and lithologic control. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
@@ -53,7 +53,7 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 
 ### Co-supervisor (unofficial)
 
-- 伊藤有加 (2013.03) 地盤情報データベースの解析に基づく大阪盆地の上部更新統ー完新統の形成と地形発達 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
+- ITO, Yuka (2013.03) [Formation of Upper Pleistocene to Holocene depositional sequences and landforms in the Osaka intra-arc basin based on borehole database analyses](http://hdl.handle.net/2261/56917) [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 
 ## master theses
 
@@ -61,11 +61,11 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 
 - HUANG, Kailun (2026.09) Deep learning-based detection of coniferous trees using multimodal 3D point clouds and imagery: A case study in central Hokkaido, Japan. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - KONISHI, Leo (2026.03) Efficiency of implementing electric bus transportation infrastructure in Niseko resort area, Hokkaido, Japan. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 松村駿作 (2026.03) A spatial analysis of bicycle use in Sapporo City, Hokkaido, Japan based on trip data. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 猪又雅史 (2025.03) 都市近郊山地における登山道地形の特徴と利用の分析－札幌市藻岩山を例に－ [in Japanese]. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 今川知美 (2024.03) Relationships between algal distribution and microtopography in the intertidal zone in Etomo Peninsula, Hokkaido, Japan. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
+- MATSUMURA, Shunsaku (2026.03) A spatial analysis of bicycle use in Sapporo City, Hokkaido, Japan based on trip data. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
+- INOMATA, Masafumi (2025.03) 都市近郊山地における登山道地形の特徴と利用の分析－札幌市藻岩山を例に－ [in Japanese]. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
+- IMAGAWA, Satomi (2024.03) Relationships between algal distribution and microtopography in the intertidal zone in Etomo Peninsula, Hokkaido, Japan. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - XU, Bowei (2024.03) Assessment of coniferous forest parameters by regression analysis using satellite imagery and UAS-Lidar point cloud. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 坂井友哉 (2024.03) Assessing the effectiveness of smartphone-borne mobile LiDAR for efficient mountain environment management: A case study on Mt. Rishiri. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
+- SAKAI, Tomoya (2024.03) Assessing the effectiveness of smartphone-borne mobile LiDAR for efficient mountain environment management: A case study on Mt. Rishiri. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - WANG, Luyao (2023.09) Simulation and visualization of topographic changes using spatiotemporal interpolation for effective disaster risk reduction. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - YU, Xinyue (2023.03) Vegetation recovery assessments in landslide-affected areas after the 2018 Hokkaido Eastern Iburi Earthquake. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - WANG, Xiaoxiao (2023.03) Vegetation recovery assessment using UAVs in forest areas after the 2018 Hokkaido Eastern Iburi Earthquake. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
@@ -73,8 +73,8 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 - KE, Wenwen (2022.09) Application of three-dimensional digital contents of Silk Road in museums for history and geography education. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - XU, Zitong (2022.03) Spatial characteristics of public bus service in urban Sapporo. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
 - LO, Lap Wing Tennyson (2021.09) Changes in morphological characteristics of drainage basins following coseismic landslides by the 2018 Hokkaido Eastern Iburi Earthquake. Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University
-- 杉田 渓 (2017.03) [The analysis of bicycle movement using GNSS probe data](https://repository.dl.itc.u-tokyo.ac.jp/records/49214). Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
-- 蝦名益仁 (2017.03) [Development of analysis method on the relationships between tree shape and topographic change](https://repository.dl.itc.u-tokyo.ac.jp/records/49204). Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
+- SUGITA, Kei (2017.03) [The analysis of bicycle movement using GNSS probe data](https://repository.dl.itc.u-tokyo.ac.jp/records/49214). Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
+- EBINA, Masuto (2017.03) [Development of analysis method on the relationships between tree shape and topographic change](https://repository.dl.itc.u-tokyo.ac.jp/records/49204). Dept. of Socio-Cultural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo
 
 ### Co-examiner / co-supervisor
 
@@ -124,9 +124,9 @@ Doctoral and master theses that I have supervised or reviewed (as chief or co-re
 
 ### Co-supervisor (unofficial)
 
-- 森 大樹 (2016.03) 多時期の高解像度DEMを用いた土石流頻発流域の統計的地形解析－安倍川上流域を例として－ [in Japanese]. Dept. of Earth and Planetary Science, Graduate School of Science, The University of Tokyo (Chief examiner: Takashi Oguchi)
+- MORI, Hiroki (2016.03) 多時期の高解像度DEMを用いた土石流頻発流域の統計的地形解析－安倍川上流域を例として－ [in Japanese]. Dept. of Earth and Planetary Science, Graduate School of Science, The University of Tokyo (Chief examiner: Takashi Oguchi)
 - 高山知美 (2013.03) あぶくま洞における鍾乳石の分布を規定する地形要因：3Dレーザー測量データを用いた解析 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
-- 大澤幸太 (2010.03) 火山の開析度および開析深と形成年代の関係 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
+- OSAWA, Kota (2010.03) 火山の開析度および開析深と形成年代の関係 [in Japanese]. Dept. of Natural Environmental Studies, Graduate School of Frontier Sciences, The University of Tokyo (Chief examiner: Takashi Oguchi)
 
 ## bachelor theses
 
