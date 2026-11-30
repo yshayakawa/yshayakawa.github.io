@@ -90,3 +90,5 @@ lang_dir: jp
   - 地理学概論 (FY 2008)
   - 自然地理学1 (FY 2008)
   - 自然地理学2 (FY 2008)
+
+{% include visual-assets.html %}
