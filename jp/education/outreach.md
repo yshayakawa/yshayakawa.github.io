@@ -7,3 +7,5 @@ lang_dir: jp
 ---
 
 {% include education/outreach.md %}
+
+{% include visual-assets.html %}
