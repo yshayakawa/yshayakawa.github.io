@@ -16,6 +16,7 @@
     [/立教|Rikkyo/, 'u-rik'],
     [/共立|Kyoritsu/, 'u-kyr'],
     [/川村|Kawamura/, 'u-kaw'],
+    [/カンタベリー|Canterbury/, 'u-can'],
     [/京都大学|Kyoto University/, 'u-kyo']
   ];
   function kids(el, tag) {

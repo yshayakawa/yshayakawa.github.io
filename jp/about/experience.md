@@ -15,7 +15,7 @@ lang_dir: jp
 - 2009年4月-2013年8月 東京大学空間情報科学研究センター・助教
 - 2009年9月-2016年3月 慶應大学環境情報学部・非常勤講師
 - 2010年4月-2018年3月 東京大学理学部地球惑星環境科学科・非常勤講師
-- 2010年4月- 立教大学文学部史学科・兼任講師
+- 2010年4月-2019年9月 立教大学文学部史学科・兼任講師
 - 2011年9月-2014年3月, 2016年9月-2018年3月 お茶の水女子大学文教育学部・非常勤講師
 - 2013年9月-2018年8月 東京大学空間情報科学研究センター・准教授
 - 2013年10月-2018年8月 東京大学大学院新領域創成科学研究科社会文化環境学専攻・准教授（兼任）
@@ -28,4 +28,4 @@ lang_dir: jp
 
 - 2007年3月 東京大学大学院理学系研究科地球惑星科学専攻博士課程（同・21世紀COE「多圏地球システムの進化と変動の予測可能性」予測地球科学コース選抜）修了　博士（理学）
 
-博士論文 “Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds“
+博士論文：[Hayakawa, Y. (2007): Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds（日本の山地流域における河床遷急区間の分布と形成）]({{ '/jp/publications/other/#phd-thesis' | relative_url }})（業績ページ「学位論文」）

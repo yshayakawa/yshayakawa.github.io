@@ -17,7 +17,7 @@ lang_dir: en
 - 04/2009-08/2013 Assistant Professor @ Center for Spatial Information Science, The University of Tokyo, Japan
 - 09/2009-03/2016 Adjunct Lecturer @ Faculty of Environment and Information Studies, Keio University, Japan
 - 04/2010-03/2018 Adjunct Lecturer @ Department of Earth and Planetary Environmental Science, The University of Tokyo, Japan
-- 04/2010- Adjunct Lecturer @ College of Arts, Rikkyo University, Japan
+- 04/2010-09/2019 Adjunct Lecturer @ College of Arts, Rikkyo University, Japan
 - 09/2011-03/2014, 09/2016-03/2018 Adjunct Lecturer @ Faculty of Letters and Education, Ochanomizu University, Japan
 - 09/2013-08/2018 Associate Professor @ Center for Spatial Information Science, The University of Tokyo, Japan
 - 10/2013-08/2018 Associate Professor (concurrent) @ Department of Socio-Cultural Environmental Studies, Graduate School of Frontier Science, The University of Tokyo, Japan
@@ -32,4 +32,4 @@ lang_dir: en
 
 PhD degree in Science (Earth and Planetary Science) (March 2007)
 
-Thesis on “Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds“
+PhD thesis: [Hayakawa, Y. (2007): Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds (日本の山地流域における河床遷急区間の分布と形成)]({{ '/en/publications/other/#phd-thesis' | relative_url }}) (see Dissertations on the publications page)

@@ -8,6 +8,7 @@
   --u-kyr: #8E1B2E;  /* Kyoritsu dark red */
   --u-keio: linear-gradient(#0F2B8B 0 33.4%, #D2232A 33.4% 66.7%, #0F2B8B 66.7% 100%);
   --u-kaw: #C8202F;  /* Kawamura Gakuen (red) */
+  --u-can: #CC0011;  /* Univ. of Canterbury (red) */
 }
 h4.lc-univ.u-hu, li.vr.u-hu .vr-body { border-left-color: var(--u-hu); }
 h4.lc-univ.u-hue, li.vr.u-hue .vr-body { border-image: linear-gradient(#2E8B57, #1D6FB8) 1; }
@@ -17,3 +18,4 @@ h4.lc-univ.u-rik, li.vr.u-rik .vr-body { border-left-color: var(--u-rik); }
 h4.lc-univ.u-kyr, li.vr.u-kyr .vr-body { border-left-color: var(--u-kyr); }
 h4.lc-univ.u-keio, li.vr.u-keio .vr-body { border-image: var(--u-keio) 1; }
 h4.lc-univ.u-kaw, li.vr.u-kaw .vr-body { border-left-color: var(--u-kaw); }
+h4.lc-univ.u-can, li.vr.u-can .vr-body { border-left-color: var(--u-can); }
