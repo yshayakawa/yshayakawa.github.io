@@ -10,8 +10,10 @@ lang_dir: jp
 
 （[国際環境保全コース](https://www.ees.hokudai.ac.jp/division/kigaku/modules/courses/GEM.html) 兼担）
 
-<ul class="sublist">
-<li><a href="{{ '/jp/education/lectures/' | relative_url }}">lectures 授業担当</a></li>
-<li><a href="{{ '/jp/education/thesis/' | relative_url }}">thesis 学位論文の指導・審査</a></li>
-<li><a href="{{ '/jp/education/outreach/' | relative_url }}">outreach 展示・公開講座・メディア</a></li>
-</ul>
+<div class="pgrid">
+<a class="pcard" href="{{ '/jp/education/lectures/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-talk.svg' | relative_url }}" alt=""><span><b>lectures</b><small>授業担当</small></span></a>
+<a class="pcard" href="{{ '/jp/education/thesis/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>thesis</b><small>学位論文の指導・審査</small></span></a>
+<a class="pcard" href="{{ '/jp/education/outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-media.svg' | relative_url }}" alt=""><span><b>outreach</b><small>展示・公開講座・メディア</small></span></a>
+</div>
+
+{% include visual-assets.html %}

@@ -1,0 +1,54 @@
+/* Visual lists (lectures / outreach) and pictogram cards (education / research top). Rows are built by assets/js/visual.js */
+#container h2, #container h3, #container h4 { font-weight: bold; }
+
+/* ---- pictogram cards ---- */
+.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin: 1.6em 0 1.8em; }
+.pcard { display: flex; align-items: center; gap: 16px; padding: 14px 16px; border: 1px solid #ddd; border-left: 5px solid #23651C; border-radius: 10px; background: #fff; color: #222; text-decoration: none; transition: box-shadow .15s, border-color .15s, transform .15s; }
+.pcard:hover { box-shadow: 0 3px 12px rgba(0,0,0,.12); border-color: #23651C; transform: translateY(-1px); text-decoration: none; }
+.pcard img { width: 76px; height: 64px; flex: none; object-fit: contain; }
+.pcard b { display: block; font-size: 1.12em; line-height: 1.3; }
+.pcard small { display: block; margin-top: .15em; color: #777; font-size: .84em; line-height: 1.45; }
+.rs-text { max-width: 62em; color: #444; line-height: 1.75; font-size: .95em; }
+.rs-text p { margin: 0 0 1em; }
+.rs-text p.rs-jp { padding-top: .4em; border-top: 1px dashed #ddd; }
+
+/* ---- menu (outreach) ---- */
+.vmenu { margin: 0 0 1.4em; line-height: 1.6; }
+.vmenu a { text-decoration: none; font-weight: bold; }
+.vmenu a:hover { text-decoration: underline; }
+.vmenu a + a::before { content: "\FF5C"; display: inline-block; margin: 0 .7em; color: #aaa; font-weight: normal; }
+.vcount { font-size: .65em; font-weight: normal; color: #888; margin-left: .6em; }
+
+/* ---- lectures: university blocks ---- */
+h4.lc-univ { border-left: 6px solid #999; padding-left: 10px; margin: 2em 0 .3em; font-size: 1.15em; }
+h4.lc-univ.hu { border-left-color: #23651C; }
+h4.lc-univ.ut { border-left-color: #0B8BEE; }
+ul.lc-facs { list-style: none; margin: 0; padding: 0; }
+ul.lc-facs > li { margin: 0; padding: 0; }
+.lc-fac { margin: .9em 0 .25em; font-size: .9em; font-weight: bold; color: #555; }
+
+/* ---- row list shared by lectures / outreach ---- */
+ul.vlist { list-style: none; margin: .3em 0 1.4em; padding: 0; border-top: 1px solid #e3e3e3; }
+ul.vlist > li.vr { display: grid; grid-template-columns: 4.6em 1fr; gap: 0 14px; padding: 9px 4px 9px 0; margin: 0; border-bottom: 1px solid #e3e3e3; }
+ul.lc-facs ul.vlist > li.vr { grid-template-columns: 6.4em 1fr; }
+ul.vlist > li.vr::before { content: none; }
+.vr-date { text-align: right; line-height: 1.15; padding-top: 2px; white-space: nowrap; }
+.vr-date b { display: block; font-size: 1.2em; color: #333; min-height: 1.1em; }
+.vr-date b.sm { font-size: .8em; white-space: normal; }
+.vr-date small { color: #888; font-size: .8em; }
+.vr-body { min-width: 0; border-left: 4px solid #ccc; padding-left: 12px; line-height: 1.55; overflow-wrap: anywhere; }
+li.vr.hu .vr-body { border-left-color: #23651C; }
+li.vr.ut .vr-body { border-left-color: #0B8BEE; }
+li.vr.ex .vr-body { border-left-color: #B8860B; }
+li.vr.ws .vr-body { border-left-color: #23651C; }
+li.vr.md .vr-body { border-left-color: #8E44AD; }
+.vr-name { font-weight: bold; color: #222; }
+.vr-chip { display: inline-block; padding: 0 7px; margin-left: .55em; border: 1px solid #bbb; border-radius: 10px; font-size: .78em; font-weight: normal; color: #555; background: #f6f6f6; white-space: nowrap; vertical-align: .08em; }
+.vr-chip.now { border-color: #23651C; color: #23651C; background: #eef6ec; }
+ul.vr-sub { margin: .3em 0 0; padding-left: 1.2em; font-size: .92em; color: #555; }
+.vr-body p { margin: 0; }
+@media (max-width: 560px) {
+  .pgrid { grid-template-columns: 1fr; }
+  ul.vlist > li.vr { grid-template-columns: 3.6em 1fr; gap: 0 8px; }
+  ul.lc-facs ul.vlist > li.vr { grid-template-columns: 4.8em 1fr; }
+}
