@@ -8,35 +8,42 @@ lang_dir: en
 
 ## Links
 
-### laboratory
+### laboratories and organizations
 
-- [Geomorphology & Geography Research Group at CSIS, Univ. Tokyo / 地形学・地理学研究グループ](http://oguchaylab.csis.u-tokyo.ac.jp/)
-
-  - [Center for Spatial Information Science / 空間情報科学研究センター](http://csis.u-tokyo.ac.jp/)
-- [Geomorphology Laboratory, University of Tsukuba](http://www.geoenv.tsukuba.ac.jp/~chikei/en/)
-- [Geomorphology Joint Seminar, The University of Tokyo](http://wiki.livedoor.jp/ut_geomorphology/)
-- [Spatiotemporal Informatics Behaviormetrics Laboratory, Doshisha University](http://www.cis.doshisha.ac.jp/htsumura/)
-- [Oki Lab](http://hydro.iis.u-tokyo.ac.jp/index.shtml)
-- [Watershed Management Lab., University of Tsukuba](http://ryuiki.agbi.tsukuba.ac.jp/)
+<div class="pbtns">
+<a href="http://oguchaylab.csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">Geomorphology &amp; Geography Research Group, CSIS, Univ. Tokyo</a>
+<a href="http://csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">Center for Spatial Information Science</a>
+<a href="http://www.geoenv.tsukuba.ac.jp/~chikei/en/" target="_blank" rel="noopener">Geomorphology Laboratory, Univ. Tsukuba</a>
+<a href="http://wiki.livedoor.jp/ut_geomorphology/" target="_blank" rel="noopener">Geomorphology Joint Seminar, Univ. Tokyo</a>
+<a href="http://www.cis.doshisha.ac.jp/htsumura/" target="_blank" rel="noopener">Spatiotemporal Informatics Behaviormetrics Laboratory, Doshisha Univ.</a>
+<a href="http://hydro.iis.u-tokyo.ac.jp/index.shtml" target="_blank" rel="noopener">Oki Lab</a>
+<a href="http://ryuiki.agbi.tsukuba.ac.jp/" target="_blank" rel="noopener">Watershed Management Lab., Univ. Tsukuba</a>
+</div>
 
 ### people
 
-- [Takashi Oguchi](http://ogu.csis.u-tokyo.ac.jp/)
-- [Shoji Doshida](http://home.csis.u-tokyo.ac.jp/~sdoshida/)
-- [Hitoshi Saito](http://home.csis.u-tokyo.ac.jp/~saito/)
-- [Tatsuya Oda](http://www.geocities.jp/tatsuya_barcelo/)
-- [Zhou Lin](http://mypage.zju.edu.cn/zlin)
-- [Masumi Zaiki](http://econ.fh.seikei.ac.jp/~mzaiki/contents_ja/index.html)
-- [Teiji Watanabe](http://www.teiwatanabe.com/)
-- [Takuro Ogura](https://www.geoguraphy.com/)
+<div class="pbtns">
+<a href="http://ogu.csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">Takashi Oguchi</a>
+<a href="http://home.csis.u-tokyo.ac.jp/~sdoshida/" target="_blank" rel="noopener">Shoji Doshida</a>
+<a href="http://home.csis.u-tokyo.ac.jp/~saito/" target="_blank" rel="noopener">Hitoshi Saito</a>
+<a href="http://www.geocities.jp/tatsuya_barcelo/" target="_blank" rel="noopener">Tatsuya Oda</a>
+<a href="http://mypage.zju.edu.cn/zlin" target="_blank" rel="noopener">Zhou Lin</a>
+<a href="http://econ.fh.seikei.ac.jp/~mzaiki/contents_ja/index.html" target="_blank" rel="noopener">Masumi Zaiki</a>
+<a href="http://www.teiwatanabe.com/" target="_blank" rel="noopener">Teiji Watanabe</a>
+<a href="https://www.geoguraphy.com/" target="_blank" rel="noopener">Takuro Ogura</a>
+</div>
 
 ## Blogs (beta)
 
-- [DYNAMIC EARTH](http://geomorphoto.blogspot.com/)
-- [technical tips for geomorphological gis](http://g-gis.blogspot.com/)
-- [goody-goody trend](http://trendysh.blogspot.com/)
+<div class="pbtns">
+<a href="http://geomorphoto.blogspot.com/" target="_blank" rel="noopener">DYNAMIC EARTH</a>
+<a href="http://g-gis.blogspot.com/" target="_blank" rel="noopener">technical tips for geomorphological gis</a>
+<a href="http://trendysh.blogspot.com/" target="_blank" rel="noopener">goody-goody trend</a>
+</div>
 
 ## old sites
 
-- [personal website at CSIS](https://warp.ndl.go.jp/info:ndljp/pid/11126599/home.csis.u-tokyo.ac.jp/~hayakawa/index.html) (~2018)
-- [みんなのひろば](https://warp.ndl.go.jp/info:ndljp/pid/12888527/home.csis.u-tokyo.ac.jp/~hayakawa/hiroba/index.html) (~2005)
+<div class="pbtns">
+<a href="https://warp.ndl.go.jp/info:ndljp/pid/11126599/home.csis.u-tokyo.ac.jp/~hayakawa/index.html" target="_blank" rel="noopener">personal website at CSIS (~2018)</a>
+<a href="https://warp.ndl.go.jp/info:ndljp/pid/12888527/home.csis.u-tokyo.ac.jp/~hayakawa/hiroba/index.html" target="_blank" rel="noopener">Minna no Hiroba (~2005)</a>
+</div>
