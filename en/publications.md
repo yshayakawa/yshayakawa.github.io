@@ -13,3 +13,4 @@ lang_dir: en
 </div>
 
 {% include visual-assets.html %}
+<link rel="stylesheet" href="{{ '/assets/css/pub-cards.css' | relative_url }}">
