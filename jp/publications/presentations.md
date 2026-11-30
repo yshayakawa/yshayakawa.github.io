@@ -7,7 +7,6 @@ lang_dir: jp
 page_class: pubs
 ---
 
-学会発表など
 
 ## 学会発表（発表者）
 
