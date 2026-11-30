@@ -33,15 +33,15 @@ lang_dir: jp
 
 滝を調べてみませんか？
 
-[研究紹介 »]({{ '/jp/research/bedrock-rivers/' | relative_url }})
+[研究紹介 »]({{ '/jp/research/topics/bedrock-rivers/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
 小型無人航空機等の地球環境科学的活用
 
-鳥の目・虫の目から地表を眺めてみませんか？
+鳥の目・虫の目から地表を眨めてみませんか？
 
-[研究紹介 »]({{ '/jp/research/high-definition-topography/' | relative_url }}#sfm)
+[研究紹介 »]({{ '/jp/research/topics/high-definition-topography/' | relative_url }}#sfm)
 </div>
 
 <div class="card" markdown="1">
@@ -49,7 +49,7 @@ lang_dir: jp
 
 現代から古代までの景観に想像を膨らませてみませんか？
 
-[研究紹介 »]({{ '/jp/research/geoarchaeology/' | relative_url }})
+[研究紹介 »]({{ '/jp/research/topics/geoarchaeology/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
@@ -79,7 +79,7 @@ lang_dir: jp
 
 森林を測ってみませんか？
 
-[研究紹介 »]({{ '/jp/research/high-definition-topography/' | relative_url }}#tls)
+[研究紹介 »]({{ '/jp/research/topics/high-definition-topography/' | relative_url }}#tls)
 </div>
 
 </div>

@@ -32,7 +32,7 @@ Fluvial geomorphology on erosional landscapes in bedrock rivers in relation to w
 
 Investigate waterfalls or knickpoints?
 
-[related research »]({{ '/en/research/bedrock-rivers/' | relative_url }})
+[related research »]({{ '/en/research/topics/bedrock-rivers/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
@@ -40,7 +40,7 @@ Applications of small unmanned aerial system (UAS, drones) for environmental geo
 
 Watch the earth surface from bird-eye or insect-eye views?
 
-[related research »]({{ '/en/research/high-definition-topography/' | relative_url }}#sfm)
+[related research »]({{ '/en/research/topics/high-definition-topography/' | relative_url }}#sfm)
 </div>
 
 <div class="card" markdown="1">
@@ -48,7 +48,7 @@ Watch the earth surface from bird-eye or insect-eye views?
 
 Laser scanning in forest?
 
-[related research »]({{ '/en/research/high-definition-topography/' | relative_url }}#tls)
+[related research »]({{ '/en/research/topics/high-definition-topography/' | relative_url }}#tls)
 </div>
 
 <div class="card" markdown="1">
@@ -56,7 +56,7 @@ Relationships between archaeological sites and palaeoenvironments in West and Ce
 
 Imagine the past and present landscapes in the oriental countries?
 
-[related research »]({{ '/en/research/geoarchaeology/' | relative_url }})
+[related research »]({{ '/en/research/topics/geoarchaeology/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
