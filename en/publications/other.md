@@ -55,26 +55,26 @@ page_class: pubs
 
 ## Dissertations
 
-### PhD thesis
+### PhD thesis {#phd-thesis}
+
+Hayakawa, Y. (2007): Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds（日本の山地流域における河床遷急区間の分布と形成）. [[Repository, The University of Tokyo](https://gakui.dl.itc.u-tokyo.ac.jp/cgi-bin/gazo.cgi?no=122151)]
 
 東京大学大学院理学系研究科（地球惑星科学専攻）
-
-Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds
 
 学位： 平成19（2007）年3月22日 博士（理学） （博理 第5014号）
 
-### Master's thesis
+### Master's thesis {#masters-thesis}
+
+Hayakawa, Y. (2004): Form and distribution of fluvial knickzones in mountainous watersheds: A GIS analysis for Kanto, Japan（山地流域における河床遷急区間の形態と分布―関東地方におけるGISによる研究）.
 
 東京大学大学院理学系研究科（地球惑星科学専攻）
 
-Hayakawa, Y. (2004): Form and distribution of fluvial knickzones in mountainous watersheds: A GIS analysis for Kanto, Japan.
-
 学位： 平成16（2004）年3月25日 修士（理学） （修理 第9880号）
 
-### Bachelor's thesis
+### Bachelor's thesis {#bachelors-thesis}
+
+Hayakawa, Y. (2002): Rates of waterfall recession in Boso Peninsula, Japan（房総半島における滝の後退速度）.
 
 筑波大学第一学群自然学類（地球科学専攻 地形学研究室）
-
-Hayakawa, Y. (2002): Rates of waterfall recession in Boso Peninsula, Japan.
 
 学位： 平成14（2002）年3月25日 学士（理学）
