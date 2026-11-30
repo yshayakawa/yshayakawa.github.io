@@ -1,0 +1,15 @@
+/* about > career / societies / awards: rows built by assets/js/about.js (uses visual.css row styles) */
+ul.vlist.exp > li.vr { grid-template-columns: 11.5em 1fr; }
+ul.vlist.exp .vr-date { font-size: .92em; line-height: 1.55; white-space: normal; }
+ul.vlist.exp .vr-date span { display: block; font-weight: bold; color: #333; }
+ul.vlist.svc > li.vr { grid-template-columns: 5.4em 1fr; }
+ul.vlist.svc .vr-name { font-weight: normal; }
+ul.vlist.svc li.hs > .vr-body > .vr-name { font-weight: bold; }
+.vr-place { font-size: .88em; color: #666; line-height: 1.5; }
+ul.vr-roles { list-style: none; margin: .4em 0 0; padding: 0; }
+ul.vr-roles > li { padding: .14em 0; font-size: .93em; color: #444; border-top: 1px dotted #e4e4e4; }
+ul.vr-roles > li::before { content: none; }
+@media (max-width: 560px) {
+  ul.vlist.exp > li.vr { grid-template-columns: 7.6em 1fr; }
+  ul.vlist.svc > li.vr { grid-template-columns: 4.2em 1fr; }
+}

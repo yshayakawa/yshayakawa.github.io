@@ -26,8 +26,6 @@ lang_dir: jp
 
 ## 学歴
 
-- 東京大学大学院理学系研究科地球惑星科学専攻博士課程（同・21世紀COE「多圏地球システムの進化と変動の予測可能性」予測地球科学コース選抜）修了
-
-博士（理学） 2007年3月
+- 2007年3月 東京大学大学院理学系研究科地球惑星科学専攻博士課程（同・21世紀COE「多圏地球システムの進化と変動の予測可能性」予測地球科学コース選抜）修了　博士（理学）
 
 博士論文 “Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds“

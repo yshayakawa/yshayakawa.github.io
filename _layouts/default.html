@@ -42,6 +42,9 @@
         <ul>
           {% for c in item.children %}
           <li><a href="{{ pre | append: c.url | relative_url }}">{{ c.title }}</a></li>
+          {% for g in c.children %}
+          <li class="l2"><a href="{{ pre | append: g.url | relative_url }}">{{ g.title }}</a></li>
+          {% endfor %}
           {% endfor %}
         </ul>
         {% endif %}
@@ -113,6 +116,49 @@
   });
 })();
 </script>
+<script>
+/* Publications: one-line in-page menu (H2 sections) at the top, and a row of year/category jump links (H3) under each H2. */
+(function () {
+  var main = document.getElementById('container');
+  if (!main) return;
+  var h2s = main.querySelectorAll('h2');
+  if (!h2s.length) return;
+  var seq = 0;
+  function idOf(h) { if (!h.id) h.id = 'pm' + (++seq); return h.id; }
+  if (h2s.length > 1) {
+    var nav = document.createElement('div');
+    nav.className = 'vmenu';
+    Array.prototype.forEach.call(h2s, function (h) {
+      var a = document.createElement('a');
+      a.href = '#' + idOf(h);
+      a.textContent = h.textContent.trim();
+      nav.appendChild(a);
+    });
+    var t = main.querySelector('h1.pagetitle');
+    main.insertBefore(nav, t ? t.nextSibling : main.firstChild);
+  }
+  Array.prototype.forEach.call(h2s, function (h2) {
+    var hs = [], el = h2.nextElementSibling;
+    while (el && el.tagName !== 'H2') { if (el.tagName === 'H3') hs.push(el); el = el.nextElementSibling; }
+    if (hs.length < 2) return;
+    var row = document.createElement('div');
+    row.className = 'ymenu';
+    hs.forEach(function (h) {
+      var a = document.createElement('a');
+      a.href = '#' + idOf(h);
+      a.textContent = h.textContent.trim();
+      row.appendChild(a);
+    });
+    h2.parentNode.insertBefore(row, h2.nextSibling);
+  });
+})();
+</script>
+{% endif %}
+{% if page.url contains '/about/experience' or page.url contains '/about/service' or page.url contains '/about/awards' %}
+<link rel="stylesheet" href="{{ '/assets/css/visual.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/univ-colors.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">
+<script src="{{ '/assets/js/about.js' | relative_url }}"></script>
 {% endif %}
 </body>
 </html>

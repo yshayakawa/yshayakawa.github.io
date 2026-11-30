@@ -16,12 +16,15 @@
 - title: research
   url: /research/
   children:
-    - title: bedrock rivers
-      url: /research/bedrock-rivers/
-    - title: high-definition topography
-      url: /research/high-definition-topography/
-    - title: geoarchaeology
-      url: /research/geoarchaeology/
+    - title: topics
+      url: /research/topics/
+      children:
+        - title: bedrock rivers
+          url: /research/topics/bedrock-rivers/
+        - title: high-definition topography
+          url: /research/topics/high-definition-topography/
+        - title: geoarchaeology
+          url: /research/topics/geoarchaeology/
     - title: grants
       url: /research/grants/
     - title: reviews
