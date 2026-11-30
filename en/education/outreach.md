@@ -9,3 +9,5 @@ lang_dir: en
 *The entries below are listed in Japanese.*
 
 {% include education/outreach.md %}
+
+{% include visual-assets.html %}
