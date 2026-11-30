@@ -23,14 +23,14 @@ lang_dir: jp
 ### 研究者
 
 <div class="pbtns">
-<a href="http://ogu.csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">小口 高</a>
-<a href="http://home.csis.u-tokyo.ac.jp/~sdoshida/" target="_blank" rel="noopener">道福田 章二</a>
-<a href="http://home.csis.u-tokyo.ac.jp/~saito/" target="_blank" rel="noopener">齋藤 仁</a>
-<a href="http://www.geocities.jp/tatsuya_barcelo/" target="_blank" rel="noopener">小田 達也</a>
+<a href="http://ogu.csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">Takashi Oguchi</a>
+<a href="http://home.csis.u-tokyo.ac.jp/~sdoshida/" target="_blank" rel="noopener">Shoji Doshida</a>
+<a href="http://home.csis.u-tokyo.ac.jp/~saito/" target="_blank" rel="noopener">Hitoshi Saito</a>
+<a href="http://www.geocities.jp/tatsuya_barcelo/" target="_blank" rel="noopener">Tatsuya Oda</a>
 <a href="http://mypage.zju.edu.cn/zlin" target="_blank" rel="noopener">Zhou Lin</a>
-<a href="http://econ.fh.seikei.ac.jp/~mzaiki/contents_ja/index.html" target="_blank" rel="noopener">財木 益実</a>
-<a href="http://www.teiwatanabe.com/" target="_blank" rel="noopener">渡辺 悠二</a>
-<a href="https://www.geoguraphy.com/" target="_blank" rel="noopener">小倉 拓郎</a>
+<a href="http://econ.fh.seikei.ac.jp/~mzaiki/contents_ja/index.html" target="_blank" rel="noopener">Masumi Zaiki</a>
+<a href="http://www.teiwatanabe.com/" target="_blank" rel="noopener">Teiji Watanabe</a>
+<a href="https://www.geoguraphy.com/" target="_blank" rel="noopener">Takuro Ogura</a>
 </div>
 
 ## ブログ（ベータ）
