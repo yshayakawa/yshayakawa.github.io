@@ -51,4 +51,30 @@ page_class: pubs
 - Hayakawa, Y.S., Oguchi, T., Komatsubara, J., Ito, K., Hori, K., Nishiaki, Y. (2007) Cover illustration of [Geographical Research Volume 45 Issue 1](http://www3.interscience.wiley.com/journal/117994505/issue).
 - 早川裕一 (2005) 海外インターンシップ報告. 東京大学21世紀COEプログラム「多圏地球システムの進化と変動の予測可能性」News Letter, Vol. 3, No. 2, p. 9-10.
 - 早川裕一, 横山勝三, 小口 高 (2005) 阿蘇・五老ヶ滝. [「地形」26巻3号](http://ci.nii.ac.jp/vol_issue/nels/AN00333248/ISS0000128824_ja.html)表紙写真・解説.
-- 早川裕一 (2005) 海外インターンシップ報告. 東京大学21世紀COEプログラム「多圏地球システムの進化と変動の予測可能性」平成
+- 早川裕一 (2005) 海外インターンシップ報告. 東京大学21世紀COEプログラム「多圏地球システムの進化と変動の予測可能性」平成１５-１６年度報告書, 139.
+
+## 学位論文
+
+### 博士論文 {#phd-thesis}
+
+Hayakawa, Y. (2007): Spatial distribution and formation of fluvial knickzones in Japanese mountain watersheds（日本の山地流域における河床遷急区間の分布と形成）. [[東京大学学位論文リポジトリ](https://gakui.dl.itc.u-tokyo.ac.jp/cgi-bin/gazo.cgi?no=122151)]
+
+東京大学大学院理学系研究科（地球惑星科学専攻）
+
+学位： 平成１９（2007）年3月22日 博士（理学） （博理 第5014号）
+
+### 修士論文 {#masters-thesis}
+
+Hayakawa, Y. (2004): Form and distribution of fluvial knickzones in mountainous watersheds: A GIS analysis for Kanto, Japan（山地流域における河床遷急区間の形態と分布―関東地方におけるGISによる研究）.
+
+東京大学大学院理学系研究科（地球惑星科学専攻）
+
+学位： 平成１６（2004）年3月25日 修士（理学） （修理 第9880号）
+
+### 卒業論文 {#bachelors-thesis}
+
+Hayakawa, Y. (2002): Rates of waterfall recession in Boso Peninsula, Japan（房総半島における滝の後退速度）.
+
+筑波大学第一学群自然学類（地球科学専攻 地形学研究室）
+
+学位： 平成１４（2002）年3月25日 学士（理学）
