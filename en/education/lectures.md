@@ -90,3 +90,5 @@ lang_dir: en
   - Geography (FY 2008)
   - Physical geography I (FY 2008)
   - Physical geography II (FY 2008)
+
+{% include visual-assets.html %}
