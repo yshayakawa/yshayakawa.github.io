@@ -8,7 +8,7 @@
 - NGWIRA, Susan (2026.09) Direct and indirect drivers of streamflow variability: An integrated structural assessment of the Mukawa River Basin, Hokkaido, Japan (河川流量変動の直接的および間接的な要因：北海道，鵡川流域における統合的構造評価). 北海道大学環境科学院環境起学専攻
 - ADAMS, Lukman Boakye (2025.09) [Assessment of the effects of anthropogenic activities on forest resources using remote sensing and GIS: A case study of the Atewa Range Forest Reserve in Ghana (リモートセンシングとGISを用いた森林資源に対する人為的活動の影響の評価：ガーナ・アテワ森林保護区を例に)](https://doi.org/10.14943/doctoral.k16567). 北海道大学環境科学院環境起学専攻
 - MUHAMMAD ZULHILMI, Abdul Azim (2025.09) [Advancing the use of immersive VR in geoscience: Virtual landslide fieldwork for research and education (地球科学における没入型VRの活用：ランドスライドのバーチャルフィールドワークによる研究と教育展開)](https://doi.org/10.14943/doctoral.k16568). 北海道大学環境科学院環境起学専攻
-- FAISAL, B. M. Refat (2024.03) [Geospatial analysis on multiscale geomorphic processes and sediment connectivity in the Brahmaputra River basin](https://hdl.handle.net/2115/91775). Division of Environmental Science Development, Graduate School of Environmental Science, Hokkaido University (ブラマプトラ川流域における地形プロセスと土砂接続性の地理空間情報解析. 北海道大学環境科学院環境起学専攻)
+- FAISAL, B. M. Refat (2024.03) [Geospatial analysis on multiscale geomorphic processes and sediment connectivity in the Brahmaputra River basin (ブラマプトラ川流域における地形プロセスと土砂接続性の地理空間情報解析)](https://hdl.handle.net/2115/91775). 北海道大学環境科学院環境起学専攻
 - 小倉拓郎 (2021.03) 高精細地形情報を利用した地域環境理解のモデル構築 (Model construction of regional environmental understanding using high-definition topographic data). 東京大学新領域創成科学研究科社会文化環境学専攻
 
 ### 副査・副指導
@@ -35,12 +35,12 @@
 - ZAHRA, Tuba (2017.03) [Spatial distribution and formation of fluvial knickzones in central Japan extracted using multi-resolution Digital Elevation Models (DEMs) and GIS-based tools](https://repository.dl.itc.u-tokyo.ac.jp/records/51037). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - 岡谷隆基 (2017.03) [災害・環境解析のためのリモートセンシング能動型センサの応用](https://doi.org/10.15083/00077338). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - SI, Ruochen (2016.09) Collaborative mobile map collaging for local knowledge sharing. 東京大学新領域創成科学研究科社会文化環境学専攻（主査：有川正俊）
-- PAUDEL, Uttam (2016.09) Landslide susceptibility assessment using machine leraning with emphasis on scaling and topographic representation issues. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
+- PAUDEL, Uttam (2016.09) [Landslide susceptibility assessment using machine leraning with emphasis on scaling and topographic representation issues](https://doi.org/10.15083/00075345). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - CHEN, Hao (2016.09) [Geomorphological and geoenvironmental approaches for evaluating karst terrain in Guizhou Province, China](https://repository.dl.itc.u-tokyo.ac.jp/records/50222). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - 佐藤 李菜 (2016.03) [機械学習を用いた内水氾濫による浸水リスク評価手法の構築](https://doi.org/10.15083/00073962). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - DOU, Jie (2015.12) [Evaluation of landslide inventory, classification and susceptibility assessment based on case studies in Japan and China in varying geoenvironments](https://repository.dl.itc.u-tokyo.ac.jp/records/48020). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - CHEN, Chi-Wen (2015.09) [Evaluation of rainfall-induced mass movements and sediment yields in Taiwan](https://doi.org/10.15083/00073090). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
-- YUNUS, Ali Pulpadan (2014.09) Morphometric analysis of drainage basins in the Western Arabian Peninsula in relation to geomorphic processes and lithologic control. 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
+- YUNUS, Ali Pulpadan (2014.09) [Morphometric analysis of drainage basins in the Western Arabian Peninsula in relation to geomorphic processes and lithologic control](https://doi.org/10.15083/00007856). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 - ZHANG, Wen (2014.03) [Morphometric analyses of Danxia landforms in China using GIS and DEMs](https://doi.org/10.15083/00007137). 東京大学新領域創成科学研究科自然環境学専攻（主査：小口 高）
 
 ### 副指導（非公式）
