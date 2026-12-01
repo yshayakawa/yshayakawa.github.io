@@ -1,6 +1,6 @@
 ---
 layout: default
-title: misc
+title: その他 misc
 permalink: /jp/misc/
 lang: ja
 lang_dir: jp

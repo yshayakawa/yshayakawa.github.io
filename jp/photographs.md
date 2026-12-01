@@ -1,6 +1,6 @@
 ---
 layout: default
-title: photographs
+title: 写真 photographs
 permalink: /jp/photographs/
 lang: ja
 lang_dir: jp

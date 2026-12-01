@@ -1,6 +1,6 @@
 ---
 layout: default
-title: lab members
+title: 研究室・学生募集 lab members
 permalink: /jp/about/lab-members/
 lang: ja
 lang_dir: jp

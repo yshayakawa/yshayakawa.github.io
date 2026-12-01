@@ -1,6 +1,6 @@
 ---
 layout: default
-title: books
+title: 書籍 books
 permalink: /jp/publications/books/
 lang: ja
 lang_dir: jp
