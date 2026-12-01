@@ -1,0 +1,14 @@
+/* about page: collapsible sections (career / societies / awards) and the separated links below them */
+details.abx { border: 1px solid #ccc; margin: 0 0 .7em; background: #fff; }
+details.abx > summary { cursor: pointer; padding: .75em 1em; background: #ddd; font-weight: bold; font-size: 1.05em; list-style: none; position: relative; }
+details.abx > summary::-webkit-details-marker { display: none; }
+details.abx > summary::after { content: '+'; position: absolute; right: 1em; font-weight: normal; font-size: 1.3em; line-height: 1; top: .55em; }
+details.abx[open] > summary::after { content: '\2212'; }
+details.abx > summary:hover { background: #d2d2d2; }
+details.abx > *:not(summary) { margin-left: 1em; margin-right: 1em; }
+details.abx[open] { padding-bottom: .8em; }
+details.abx h3 { margin-top: 1.2em; }
+.abx-more { margin-top: 2.2em; padding-top: 1.2em; border-top: 2px solid #bbb; display: flex; flex-wrap: wrap; gap: .8em; }
+.abx-more a { flex: 1 1 14em; display: block; padding: 1em 1.2em; border: 1px solid #888; border-radius: 6px; text-decoration: none; font-weight: bold; text-align: center; background: #f7f7f7; }
+.abx-more a:hover { background: #eee; }
+.abx-more a small { display: block; font-weight: normal; margin-top: .2em; opacity: .75; }

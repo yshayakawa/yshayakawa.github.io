@@ -3,12 +3,6 @@
 - title: about
   url: /about/
   children:
-    - title: career / education
-      url: /about/experience/
-    - title: societies / committees
-      url: /about/service/
-    - title: awards
-      url: /about/awards/
     - title: lab members
       url: /about/lab-members/
     - title: contact

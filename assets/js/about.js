@@ -1,11 +1,6 @@
-/* about > career / societies / awards pages: turns Markdown lists into rows (date column + body).
+/* about page: turns the Markdown lists inside the collapsible sections (details.abx) into rows (date column + body).
    Edit the Markdown only; this script just changes how it is shown. */
 (function () {
-  var main = document.getElementById('container');
-  if (!main) return;
-  var p = location.pathname;
-  var kind = /\/about\/experience\/?$/.test(p) ? 'exp' : /\/about\/service\/?$/.test(p) ? 'svc' : /\/about\/awards\/?$/.test(p) ? 'awd' : '';
-  if (!kind) return;
   var ja = (document.documentElement.lang || '').indexOf('ja') === 0;
   var NOW = ja ? '現在' : 'present';
   var MON = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
@@ -61,8 +56,8 @@
     li.className = 'vr ' + (cls || '') + (sub ? ' hs' : '');
   }
 
-  function exp() {
-    kids(main, 'UL').forEach(function (ul) {
+  function exp(root) {
+    kids(root, 'UL').forEach(function (ul) {
       ul.classList.add('vlist', 'exp');
       kids(ul, 'LI').forEach(function (li) {
         var h = ownHTML(li), L = lead(h), date = '<span>&nbsp;</span>', body = h, now = false;
@@ -92,8 +87,8 @@
     li.innerHTML = h + chip;
   }
 
-  function svc() {
-    kids(main, 'UL').forEach(function (ul) {
+  function svc(root) {
+    kids(root, 'UL').forEach(function (ul) {
       ul.classList.add('vlist', 'svc');
       kids(ul, 'LI').forEach(function (li) {
         var sub = kids(li, 'UL')[0] || null;
@@ -106,8 +101,8 @@
     });
   }
 
-  function awd() {
-    kids(main, 'UL').forEach(function (ul) {
+  function awd(root) {
+    kids(root, 'UL').forEach(function (ul) {
       ul.classList.add('vlist');
       kids(ul, 'LI').forEach(function (li) {
         var h = ownHTML(li), y = '', mm = '', body = h, L = lead(h), m;
@@ -121,20 +116,19 @@
     });
   }
 
-  if (kind === 'exp') exp(); else if (kind === 'svc') svc(); else awd();
+  var boxes = document.querySelectorAll('details.abx');
+  Array.prototype.forEach.call(boxes, function (d) {
+    var k = d.getAttribute('data-kind');
+    if (k === 'exp') exp(d); else if (k === 'svc') svc(d); else if (k === 'awd') awd(d);
+  });
 
-  var h2s = main.querySelectorAll('h2');
-  if (h2s.length > 1) {
-    var nav = document.createElement('div');
-    nav.className = 'vmenu';
-    Array.prototype.forEach.call(h2s, function (h, i) {
-      if (!h.id) h.id = 'ab-sec' + (i + 1);
-      var a = document.createElement('a');
-      a.href = '#' + h.id;
-      a.textContent = h.textContent.trim();
-      nav.appendChild(a);
-    });
-    var t = main.querySelector('h1.pagetitle');
-    main.insertBefore(nav, t ? t.nextSibling : main.firstChild);
+  /* open the section named in the URL hash (also used by the old per-page URLs, which redirect here) */
+  function openHash() {
+    var id = (location.hash || '').replace(/^#/, '');
+    if (!id) return;
+    var d = document.getElementById(id);
+    if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); }
   }
+  openHash();
+  window.addEventListener('hashchange', openHash);
 })();
