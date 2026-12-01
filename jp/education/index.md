@@ -1,6 +1,6 @@
 ---
 layout: default
-title: education/outreach
+title: education/outreach 教育・アウトリーチ
 permalink: /jp/education/
 lang: ja
 lang_dir: jp
