@@ -46,4 +46,5 @@ lang_dir: jp
 <div class="pbtns">
 <a href="https://warp.ndl.go.jp/info:ndljp/pid/11126599/home.csis.u-tokyo.ac.jp/~hayakawa/index.html" target="_blank" rel="noopener">東京大学CSISの個人ページ（～2018）</a>
 <a href="https://warp.ndl.go.jp/info:ndljp/pid/12888527/home.csis.u-tokyo.ac.jp/~hayakawa/hiroba/index.html" target="_blank" rel="noopener">みんなのひろば（～2005）</a>
+<a href="https://warp.ndl.go.jp/web/20130806055445/http://oguchaylab.csis.u-tokyo.ac.jp/" target="_blank" rel="noopener">地形学・地理学研究グループ（東京大学CSIS）</a>
 </div>
