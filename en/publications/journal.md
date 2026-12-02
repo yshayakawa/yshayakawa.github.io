@@ -235,4 +235,4 @@ page_class: pubs
 - 橋本亜希子, 小口 高, 早川裕一, 林 舟, 斉藤亨治 (2004) 扇状地の末端における地形勾配の変化―DEMを用いた検討―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 129-134.
 - 小口 高, Siakeu, J., 畑屋みず穂, 高木哲也, 早川裕一 (2003) 関東～中部日本の8流域における河川懸濁物質濃度の空間分布とその規定要因．財団法人とうきゅう環境浄化財団（平成12～14年度助成調査・試験研究）研究成果報告書「GISを用いた流域分類と流出現象のモデル化に関する研究―多摩川流域丘陵地への適用―」（主任研究者：小口 高）, 129-146.
 - 早川裕一, 松倉公憲 (2003) 口絵3 : 日光,華厳滝の後退速度. 地学雑誌, 112 (4), Plate5-Plate6. [doi:10.5026/jgeography.112.4_Plate5](http://dx.doi.org/10.5026/jgeography.112.4_Plate5)
-- Hayakawa, Y.S., Matsukura, Y. (2002) Recession rates of waterfalls: a brief review. Annual Report of Institute of Geoscience, University of Tsukuba, 28, 1-4.
+- Hayakawa, Y., Matsukura, Y. (2002) Recession rates of waterfalls: a brief review. Annual Report of Institute of Geoscience, University of Tsukuba, 28, 1-4.
