@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 授業 lectures
+title: 講義 lectures
 permalink: /jp/education/lectures/
 lang: ja
 lang_dir: jp
