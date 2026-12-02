@@ -11,7 +11,6 @@ page_class: pubs
 
 ### 受理済・印刷中
 
-- 小倉拓郎・早川裕弌・山内啓之・青木賢人・田村裕彦・林 紀代美・中村洋介 (accepted) 高精細地形教育リソースの構築と地形・地図教育への活用. 地図.
 - Hayakawa, Y.S., Iizuka, K., Kasai, M., Oguchi, T., Micu, M., Dragut, L. (in press) Multi-platform 3D topographic measurements of a landslide in Muscel catchment, Buzau Subcarpathians, Romania toward repeated survey-based monitoring. International Journal of Erosion Control Engineering.
 - 早川裕弌・小倉拓郎 (accepted) 地形・地理アウトリーチ活動の教育的有効性：高精細地形情報を用いたダンボール地形模型制作の実践例の分析. 地理学論集. [[著者最終稿](https://www.dropbox.com/scl/fi/e06xy6brdol6hb6clnlrt/_-_2026acc_-_-_260908.pdf?rlkey=2mazpgyscfwre0wlop6bshayp&dl=0)]
 
@@ -21,6 +20,7 @@ page_class: pubs
 
 ### 2026
 
+- 小倉拓郎・早川裕弌・山内啓之・青木賢人・田村裕彦・林 紀代美・中村洋介 (2026.12) 高精細地形教育リソースの構築と地形・地図教育への活用. 地図, 64 (4), 25–33.
 - Mostafa, Z. I., Islam, M. M., Biswas, S., Kabir, M. N., Hayakawa, Y. S., Ali, M. Y., Islam, M. A., Terao, T. (2026.10) Flash flood susceptibility mapping in the northeastern haor basin of Bangladesh using tree-based ensemble models. Spatial Information Research, 34, 66. [https://doi.org/10.1007/s41324-026-00715-7](https://doi.org/10.1007/s41324-026-00715-7) [[blog](https://envgeo.ees.hokudai.ac.jp/2026/10/22/paper-haor-flash-flood-susceptibility/)]
 - 小倉拓郎・青木賢人・早川裕弌・林 紀代美 (2026.09) 多時期のオルソ画像を活用して地形プロセスを提示した防災学習の実践. 防災教育学研究, 7 (1), 209–214.
 - Takahashi, T., Ogura, T., Iizuka, K., Iwasa, Y., Hayakawa, Y.S., Aoki, T., Matta, N. (2026.09) Rapid fluvial response to meter-scale coseismic coastal uplift during the 2024 Noto Peninsula earthquake. Communications Earth & Environment, 7, 742. [https://doi.org/10.1038/s43247-026-03919-9](https://doi.org/10.1038/s43247-026-03919-9) [[プレスリリース](https://www.hokudai.ac.jp/news/pdf/260916_pr2.pdf)] [[blog](https://envgeo.ees.hokudai.ac.jp/2026/09/16/paper-noto-knickpoint/)]
@@ -150,7 +150,7 @@ page_class: pubs
 - 小花和宏之・早川裕弌・齋藤 仁・ゴメス クリストファー (2014.04) UAV-SfM手法と地上レーザ測量により得られたDSMの比較. 写真測量とリモートセンシング, 53 (2), 67-74. [doi:10.4287/jsprs.53.67](http://doi.org/10.4287/jsprs.53.67)
 - Dou, J., Oguchi, T., Hayakawa, Y.S., Uchiyama, S., Saito, H., Paudel, U. (2014.04) GIS-based landslide susceptibility mapping using a certainty factor model and its validation in the Chuetsu area, central Japan. In: Sassa, K., Canuti, P., Yin, Y. (eds.), Landslide Science for a Safer Geoenvironment, Vol. 2, 419-424, Springer International Publishing. [doi:10.1007/978-3-319-05050-8_65](http://dx.doi.org/10.1007/978-3-319-05050-8_65)
 - Yunus, A.P., Oguchi, T., Hayakawa, Y.S. (2014.04) Morphometric analysis of drainage basins in the western Arabian Peninsula using multivariate statistics. International Journal of Geosciences, 5 (5), 527-539 . [doi:10.4236/ijg.2014.55049](http://dx.doi.org/10.4236/ijg.2014.55049)
-- Kontani, R., Sudo, H., Yamaguchi, Y., Hayakawa, Y.S., Odaka, T. (2014.03) An archaeological survey in the vicinity of Kültepe, Kayseri Province, Turkey. In: Atici, L., Kulakoğlu, F., Barjamovic, G., Fairbairn, A. (eds.) Current Research at Kültepe-Kanesh: An interdisciplinary and integrative approach to trade networks, internationalism, and identity. [Journal of Cuneiform Studies Supplemental Series, 4](https://www.isdistribution.com/BookDetail.aspx?aId=23496), Lockwood Press, 95-106.
+- Kontani, R., Sudo, H., Yamaguchi, Y., Hayakawa, Y.S., Odaka, T. (2014.03) An archaeological survey in the vicinity of Kültepe, Kayseri Province, Turkey. In: Atici, L., Kulakoğlu, F., Barjamovic, G., Fairbairn, A. (eds.) Current Research at Kültepe-Kanesh: An interdisciplinary and integrative approach to trade networks, internationalism, and identity. [Journal of Cuneiform Studies Supplemental Series, 4](https://www.isdistribution.com/BookDetail.aspx?aId=23496), Lockwood Press, 95-106.
 - Hayakawa, Y.S., Oguchi, T. (2014.03) Spatial correspondence of knickzones and stream confluences along bedrock rivers in Japan: Implications for hydraulic formation of knickzones. Geografiska Annaler: Series A, Physical Geography, 96 (1), 9-19. [doi:10.1111/geoa.12024](http://dx.doi.org/10.1111/geoa.12024)
 - Hattanji, T., Ueda, M., Song, W., Ishii, N., Hayakawa, Y.S., Takaya, Y., Matsukura, Y. (2014.01) Field and laboratory experiments on high dissolution rates of limestone in stream flow. Geomorphology, 204, 485-492. [doi:10.1016/j.geomorph.2013.08.027](http://dx.doi.org/10.1016/j.geomorph.2013.08.027)
 - Komatsu, G., Goto, K., Baker, V.R., Oguchi, T., Hayakawa, Y.S., Saito, H., Pelletier, J.D., Mcguire, L., Iijima, Y. (2014.01) Effects of tsunami wave erosion on natural landscapes: Examples from the 2011 Tohoku-oki Tsunami. In: Y. Kontar, V. Santiago-Fandiño, T. Takahashi (eds.), Tsunami Events and Lessons Learned; Environmental and Societal Significance. Springer, pp. 243-253. [doi:10.1007/978-94-007-7269-4_13](http://dx.doi.org/10.1007/978-94-007-7269-4_13)
@@ -218,9 +218,9 @@ page_class: pubs
 - Hayakawa, Y.S., Oguchi, T., Kobayashi, H.H., Mendoza, R., De Paz, M.N., Badong, J.D., Seto, T., Kondo, Y. (2015) Developing a Prototype of Geospatial Data Sharing and Analysis System for Disaster Management in the Philippines: A Case Study on Typhoon Haiyan (Yolanda). [CSIS Discussion Paper, 139](http://www.csis.u-tokyo.ac.jp/japanese/research_activities/publications/dp/dp.html#no139), 1-24. [[Fulltext PDF](http://www.csis.u-tokyo.ac.jp/dp/139.pdf)]
 - 早川裕弌 (2015) 現地調査における地形情報取得のためのGNSSとTLS. in: 早川裕弌・内山庄一郎（編）高解像度地形情報シンポジウム論文集～地形情報のすべて～, [CSIS Discussion Paper, 137](http://www.csis.u-tokyo.ac.jp/japanese/research_activities/publications/dp/dp.html#no137), 11-19. [[Fulltext PDF](http://www.csis.u-tokyo.ac.jp/dp/137.pdf)]
 - Hayakawa, Y.S., Hotta, N. (2014) Erosion control and climate change in Japan. In: Kohler, T., Wehrli, A., Jurek, M., eds. [Mountains and climate change: A global concern](http://www.mountainpartnership.org/publications/publication-detail/en/c/271250/). Sustainable Mountain Development Series. Bern, Switzerland, Centre for Development and Environment (CDE), Swiss Agency for Development and Cooperation (SDC) and Geographica Bernensia, 68-69.
-- 紺谷亮一，小髙敬寛，須藤寛史，早川裕弌，山口雄治，F・クラックオウル，K・エムレ，S・エゼル，G・オズトゥルク (2013) トルコ共和国カイセリ県遺跡調査プロジェクト（KAYAP）第5次調査（2012年）概報．岡山市立オリエント美術館研究紀要, 27, 15-42.
+- 紺谷亮一，小髙敬寛，須藤寛史，早川裕弌，山口雄治，F・クラックオウル，K・エムレ，S・エゼル，G・オズトゥルク (2013) トルコ共和国カイセリ県遺跡調査プロジェクト（KAYAP）第5次調査（2012年）概報．岡山市立オリエント美術館研究紀要, 27, 15-42.
 - 早川裕弌, 紺谷亮一, フィクリ・クラックオウル, サバハッティン・エゼル, ギュゼル・オズトゥルク (2012) レーザ距離計と自動パノラマ撮影装置を組み合わせた簡易レーザスキャンシステムの構築. CSIS Discussion Paper, 113. [[Fulltext PDF](http://www.csis.u-tokyo.ac.jp/dp/113.pdf)]
-- 紺谷亮一，須藤寛史，山口雄治，早川裕弌，フィクリ・クラックオウル，クトゥル・エムレ (2012) トルコ共和国カイセリ県遺跡調査プロジェクト（KAYAP）第4次調査（2011年）概報．岡山市立オリエント美術館研究紀要, 26, 41-62.
+- 紺谷亮一，須藤寛史，山口雄治，早川裕弌，フィクリ・クラックオウル，クトゥル・エムレ (2012) トルコ共和国カイセリ県遺跡調査プロジェクト（KAYAP）第4次調査（2011年）概報．岡山市立オリエント美術館研究紀要, 26, 41-62.
 - 紺谷亮一, クトゥル・エムレ, フィクリ・クラックオウル, 須藤寛史, 山口雄治, 早川裕弌 (2011) トルコ共和国カイセリ県一般調査（KAYAP）概報―第3次調査（2010 年）と過去3シーズンのまとめ―. 岡山市立オリエント美術館研究紀要, 25, 15-29.
 - 紺谷亮一, クトゥル・エムレ, フィクリ・クラックオウル, 須藤寛史, 山口雄治, 津村宏臣, 岸田 徹, 早川裕弌 (2010) エイリキョイ遺跡における考古地理学的調査―トルコ共和国カイセリ県における一般調査の一成果―. 岡山市立オリエント美術館研究紀要, 24, 91-108.
 - 中家 渉, 青木 久, 早川裕弌, 松倉公憲 (2009) 連打法によるエコーチップ硬さ試験機の反発値と微小窪みとの関係. 筑波大学陸域環境研究センター報告, 10, 29-36. [[Fulltext PDF](http://www.suiri.tsukuba.ac.jp/pdf_papers/tercbull10/t1029.pdf)]
