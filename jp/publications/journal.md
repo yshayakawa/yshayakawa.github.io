@@ -12,7 +12,6 @@ page_class: pubs
 ### 受理済・印刷中
 
 - Hayakawa, Y.S., Iizuka, K., Kasai, M., Oguchi, T., Micu, M., Dragut, L. (in press) Multi-platform 3D topographic measurements of a landslide in Muscel catchment, Buzau Subcarpathians, Romania toward repeated survey-based monitoring. International Journal of Erosion Control Engineering.
-- 早川裕弌・小倉拓郎 (accepted) 地形・地理アウトリーチ活動の教育的有効性：高精細地形情報を用いたダンボール地形模型制作の実践例の分析. 地理学論集. [[著者最終稿](https://www.dropbox.com/scl/fi/e06xy6brdol6hb6clnlrt/_-_2026acc_-_-_260908.pdf?rlkey=2mazpgyscfwre0wlop6bshayp&dl=0)]
 
 ### 2027
 
@@ -21,10 +20,11 @@ page_class: pubs
 ### 2026
 
 - 小倉拓郎・早川裕弌・山内啓之・青木賢人・田村裕彦・林 紀代美・中村洋介 (2026.12) 高精細地形教育リソースの構築と地形・地図教育への活用. 地図, 64 (4), 25–33.
+- 早川裕弌・小倉拓郎 (2026) 地形・地理アウトリーチ活動の教育的有効性：高精細地形情報を用いたダンボール地形模型制作の実践例の分析. 地理学論集, 101 (2). [https://doi.org/10.7886/hgs.101.13](https://doi.org/10.7886/hgs.101.13) [[著者最終稿](https://www.dropbox.com/scl/fi/e06xy6brdol6hb6clnlrt/_-_2026acc_-_-_260908.pdf?rlkey=2mazpgyscfwre0wlop6bshayp&dl=0)]
 - Mostafa, Z. I., Islam, M. M., Biswas, S., Kabir, M. N., Hayakawa, Y. S., Ali, M. Y., Islam, M. A., Terao, T. (2026.10) Flash flood susceptibility mapping in the northeastern haor basin of Bangladesh using tree-based ensemble models. Spatial Information Research, 34, 66. [https://doi.org/10.1007/s41324-026-00715-7](https://doi.org/10.1007/s41324-026-00715-7) [[blog](https://envgeo.ees.hokudai.ac.jp/2026/10/22/paper-haor-flash-flood-susceptibility/)]
 - 小倉拓郎・青木賢人・早川裕弌・林 紀代美 (2026.09) 多時期のオルソ画像を活用して地形プロセスを提示した防災学習の実践. 防災教育学研究, 7 (1), 209–214.
 - Takahashi, T., Ogura, T., Iizuka, K., Iwasa, Y., Hayakawa, Y.S., Aoki, T., Matta, N. (2026.09) Rapid fluvial response to meter-scale coseismic coastal uplift during the 2024 Noto Peninsula earthquake. Communications Earth & Environment, 7, 742. [https://doi.org/10.1038/s43247-026-03919-9](https://doi.org/10.1038/s43247-026-03919-9) [[プレスリリース](https://www.hokudai.ac.jp/news/pdf/260916_pr2.pdf)] [[blog](https://envgeo.ees.hokudai.ac.jp/2026/09/16/paper-noto-knickpoint/)]
-- 猪又雅史・早川裕弌 (2026.06) 都市近郊山地における登山道地形の特徴と利用による影響－スマートフォン搭載LiDARを用いた計測と解析－. 地形, 47 (1), 41–57. [[blog](https://envgeo.ees.hokudai.ac.jp/2026/07/21/inomata-iphone-trail-moiwa/)]
+- 猿又雅史・早川裕弌 (2026.06) 都市近郊山地における登山道地形の特徴と利用による影響－スマートフォン搭載LiDARを用いた計測と解析－. 地形, 47 (1), 41–57. [[blog](https://envgeo.ees.hokudai.ac.jp/2026/07/21/inomata-iphone-trail-moiwa/)]
 - Osei-Essah, N., Hayakawa, Y.S., Ngwira, S. (2026.05) A satellite-based assessment of atmospheric methane over Ghana using Sentinel-5P TROPOMI. Geographical Studies, 101 (1), 1–12. [https://doi.org/10.7886/hgs.101.1](https://doi.org/10.7886/hgs.101.1)  [[blog](https://envgeo.ees.hokudai.ac.jp/2026/06/01/nadine-methane-ghana-tropomi/)]
 - Newman, D.R., Hayakawa, Y.S. (2026.05) Characterizing local land-surface dynamics with spatio-temporal surface models and robust adaptive Kalman filters. Geomorphology, 500, 110244. [https://doi.org/10.1016/j.geomorph.2026.110244](https://doi.org/10.1016/j.geomorph.2026.110244)  [[blog](https://envgeo.ees.hokudai.ac.jp/2026/02/25/landslide-kalman-filter-dan/)]
 - Harada, S., Hattanji, T., Ogura, T., Hayakawa, Y.S. (2026.04) An abandoned road as a debris trap: Estimating debris-supply rate from steep slopes based on UAV–LiDAR DEMs. Geomorphology, 499, 110193. [https://doi.org/10.1016/j.geomorph.2026.110193](https://doi.org/10.1016/j.geomorph.2026.110193) [[プレスリリース](https://www.hokudai.ac.jp/news/pdf/260216_pr2.pdf)] [[blog](https://envgeo.ees.hokudai.ac.jp/2026/02/06/abandoned_road_sediment_uas_lidar/)]
@@ -64,9 +64,9 @@ page_class: pubs
 ### 2022
 
 - Faisal, B.M.R., Hayakawa, Y.S. (2022.07) Geomorphological processes and their connectivity in hillslope, fluvial, and coastal areas in Bangladesh: A review. Progress in Earth and Planetary Science, 9, 41. [https://doi.org/10.1186/s40645-022-00500-8](https://doi.org/10.1186/s40645-022-00500-8)
-- 堀田耕平・楠本成寿・高橋秀徳・早川裕弌 (2022.07) 立山火山地獄谷における水準測量（2015〜2021年）. 月刊地球, 44 (7), 318-324.
+- 堀田耕平・楊本成寿・高橋秀徳・早川裕弌 (2022.07) 立山火山地獄谷における水準測量（2015〜2021年）. 月刊地球, 44 (7), 318-324.
 - 山内啓之・鶴岡謙一・小倉拓郎・田村裕彦・早川裕弌・飯塚浩太郎・小口 高 (2022.05) 三次元地理空間情報とVR技術を用いた遺構の散策アプリの試作と評価－地理教育への応用に向けて－．E-journal GEO, 17 (1), 169-179. [https://doi.org/10.4157/ejgeo.17.169](https://doi.org/10.4157/ejgeo.17.169)
-- 早川裕弌 (2022.05) キュルテペ遺跡の立地と自然地理的背景．西アジア考古学, 23, 127-135.
+- 早川裕弌 (2022.05) キュルテペ遺跡の立地と自然地理学的背景．西アジア考古学, 23, 127-135.
 - Oguchi, T., Wasklewicz, T., Hayakawa, Y.S. (2022.03) Remote data in fluvial geomorphology: characteristics and applications. In: Shroder, J. (ed.) Treatise on Geomorphology (Second Edition) Volume 6.2: Fluvial Geomorphology Part II. Academic Press, Elsevier, 1116-1142. [https://doi.org/10.1016/B978-0-12-818234-5.00103-6](https://doi.org/10.1016/B978-0-12-818234-5.00103-6)
 - Hotta, K., Kusumoto, S., Takahashi, H., Hayakawa, Y.S. (2022.02) Deformation source revealed from leveling survey in Jigokudani valley, Tateyama volcano, Japan. Earth, Planets and Space, 74, 32. [https://doi.org/10.1186/s40623-022-01593-7](https://doi.org/10.1186/s40623-022-01593-7)
 - Dornik, A., Drăguţ, L., Oguchi, T., Hayakawa, Y., Micu, M. (2022.02) Influence of sampling design on landslide susceptibility modeling in lithologically heterogeneous areas. Scientific Reports, 12, 2106. [https://doi.org/10.1038/s41598-022-06257-w](https://doi.org/10.1038/s41598-022-06257-w)
@@ -75,7 +75,7 @@ page_class: pubs
 
 - 小花和宏之・早川裕弌・坂上清一 (2021.09) RTK-UAV 測量において3 次元モデルのDoming を低減する方法－GCP を使用せずにcm レベルの精度を実現する撮影・データ処理－. システム農学, 37 (2), 29-38. [https://doi.org/10.14962/jass.37.2_29](https://doi.org/10.14962/jass.37.2_29)
 - 加藤 顕・三浦朋恵・蝦名益仁・早川裕弌 (2021.08) i-Treeでの樹木測定項目を用いた森林火災の評価. 日本緑化工学会誌, 47 (1), 93-98. [https://doi.org/10.7211/jjsrt.47.93](https://doi.org/10.7211/jjsrt.47.93)
-- 楠本成寿・高橋秀徳・東中基倫・早川裕弌 (2021.06) ブーゲー異常を用いた浅部間隙率分布の推定. 物理探査, 74, 30-35. [https://doi.org/10.3124/segj.74.30](https://doi.org/10.3124/segj.74.30)
+- 楊本成寿・高橋秀徳・東中基倫・早川裕弌 (2021.06) ブーゲー異常を用いた浅部間隙率分布の推定. 物理探査, 74, 30-35. [https://doi.org/10.3124/segj.74.30](https://doi.org/10.3124/segj.74.30)
 - Tsunetaka, H., Hotta, N., Imaizumi, F., Hayakawa, Y.S., Masui, T. (2021.02) Variation in rainfall patterns triggering debris flow in the initiation zone of the Ichino-sawa torrent, Ohya landslide, Japan. Geomorphology, 375, 107529. [doi:10.1016/j.geomorph.2020.107529](https://doi.org/10.1016/j.geomorph.2020.107529)
 
 ### 2020
@@ -92,12 +92,12 @@ page_class: pubs
 - 山内 啓之・小口 高・早川裕弌・瀬戸寿一 (2019.08) GISの標準コアカリキュラムと知識体系を踏まえた実習用オープン教材の開発と評価. E-journal GEO, 14 (2), 288-295. [doi:10.4157/ejgeo.14.288](https://doi.org/10.4157/ejgeo.14.288)
 - Imaizumi, F., Masui, T., Yokota, Y., Tsunetaka, H., Hayakawa, Y.S., Hotta, N. (2019.08) Initiation and runout characteristics of debris flow surges in Ohya landslide scar, Japan. Geomorphology, 339, 58-69. [doi:10.1016/j.geomorph.2019.04.026](https://doi.org/10.1016/j.geomorph.2019.04.026)
 - Sîrbu, F., Dragut, L., Oguchi, T., Hayakawa, Y., Micu, M. (2019.06) Scaling land-surface variables for landslide detection. Progress in Earth and Planetary Science, 6, 44. [doi:10.1186/s40645-019-0290-1](https://doi.org/10.1186/s40645-019-0290-1)
-- 横田優至・菊池 慧・今泉文寿・逢坂興宏・増井健志・經隆 悠・堀田紀文・早川裕弌 (2019.05) 荒廃渓流源頭部における土石流段波の流動形態. 中部森林研究, 67, 105-108.
+- 横田優至・菊池 慧・今泉文寿・逢坂興宏・増井健志・経隆 悠・堀田紀文・早川裕弌 (2019.05) 荒廃渓流源頭部における土石流段波の流動形態. 中部森林研究, 67, 105-108.
 
 ### 2018
 
 - Obanawa, H., Hayakawa, Y.S. (2018.06) Variations in volumetric erosion rates of bedrock cliffs on a small inaccessible coastal island determined using measurements by an unmanned aerial vehicle with structure-from-motion and terrestrial laser scanning. Progress in Earth and Planetary Science, 5, 33. [https://doi.org/10.1186/s40645-018-0191-8](https://doi.org/10.1186/s40645-018-0191-8)
-- 早川裕弌・安芸早穂子・辻 誠一郎 (2018.05) 古景観の復原における3次元景観情報を用いた地理的想像の喚起. E-journal GEO, 13 (1), 236-250. [https://doi.org/10.4157/ejgeo.13.236](https://doi.org/10.4157/ejgeo.13.236)
+- 早川裕弌・安芸早穂子・辛 誠一郎 (2018.05) 古景観の復原における3次元景観情報を用いた地理的想像の喚起. E-journal GEO, 13 (1), 236-250. [https://doi.org/10.4157/ejgeo.13.236](https://doi.org/10.4157/ejgeo.13.236)
 - Giordan, D., Hayakawa, Y., Nex, F., Remondino, F., Tarolli, P. (2018.04) Review article: The use of Remotely Piloted Aircraft Systems (RPAS) for natural hazards monitoring and management. Natural Hazards and Earth System Sciences, 18, 1079-1096. [doi:10.5194/nhess-18-1079-2018](http://dx.doi.org/10.5194/nhess-18-1079-2018)
 - Saito, H., Uchiyama, S., Hayakawa, Y.S., Obanawa, H. (2018.03) Landslides triggered by an earthquake and heavy rainfalls at Aso Volcano, Japan, detected by UAS and SfM-MVS photogrammetry. Progress in Earth and Planetary Science, 5, 15. [doi:10.1186/s40645-018-0169-6](http://dx.doi.org/10.1186/s40645-018-0169-6)
 - Hayakawa, Y.S., Yoshida, H., Obanawa, H., Naruhashi, R., Okumura, K., Zaiki, M., Kontani, R. (2018.02) Characteristics of debris avalanche deposits inferred from source volume estimate and hummock morphology around Mt Erciyes, central Turkey. Natural Hazards and Earth System Sciences, 18, 429-444. [doi:10.5194/nhess-18-429-2018](https://doi.org/10.5194/nhess-18-429-2018)
@@ -119,7 +119,7 @@ page_class: pubs
 
 ### 2016
 
-- 齋藤 仁・内山庄一郎・小花和宏之・早川裕弌 (2016.11) 平成 24年（2012年） 7月九州北部豪雨に伴う阿蘇火山地域での土砂生産量の推定−UAVとSfM多視点ステレオ写真測量を用いた高精細地形データの活用−. 地理学評論, 89 (6), 1-13.
+- 斉藤 仁・内山庄一郎・小花和宏之・早川裕弌 (2016.11) 平成 24年（2012年） 7月九州北部豪雨に伴う阿蘇火山地域での土砂生産量の推定−UAVとSfM多視点ステレオ写真測量を用いた高精細地形データの活用−. 地理学評論, 89 (6), 1-13.
 - 早川裕弌・小花和宏之 (2016.10) 小型無人航空機を用いたSfM多視点ステレオ写真測量による地形情報の空中計測. 物理探査, 69 (4), 297-309. doi:10.3124/segj.69.297
 - Kondo, Y., Miki, T., Kuronuma, T., Hayakawa, Y.S., Kataoka, K., Oguchi, T. (2016.08) Concurrent and sustainable development of a local-scale digital heritage inventory through action research at Bat, Oman. Journal of Cultural Heritage Management and Sustainable Development, 6 (2), 195-212. [doi:10.1108/JCHMSD-01-2016-0005](http://dx.doi.org/10.1108/JCHMSD-01-2016-0005)
 - Hayakawa, Y.S., Kusumoto, S., Matta, N. (2016.07) Application of terrestrial laser scanning for detection of ground surface deformation in small mud volcano (Murono, Japan). Earth, Planets and Space, 68, 114. [doi:10.1186/s40623-016-0495-0](http://dx.doi.org/10.1186/s40623-016-0495-0)
@@ -128,7 +128,7 @@ page_class: pubs
 - 早川裕弌・小花和宏之・齋藤 仁・内山庄一郎 (2016.07) SfM多視点ステレオ写真測量の地形学的応用. 地形, 37 (3), 321-343. [https://doi.org/10.60380/tjgu.37.3_321](https://doi.org/10.60380/tjgu.37.3_321)
 - 早川裕弌・小口 高 (2016.06) 地形学における地上レーザ測量の活用. 地学雑誌, 125 (3), 299-324. [https://doi.org/10.5026/jgeography.125.299](https://doi.org/10.5026/jgeography.125.299)
 - Paudel, U., Oguchi, T., Hayakawa, Y. (2016.05) Multi-resolution landslide susceptibility analysis using a DEM and Random Forest. International Journal of Geosciences, 7 (5), 726-743. [doi:10.4236/ijg.2016.75056](http://dx.doi.org/10.4236/ijg.2016.75056)
-- 經隆 悠・堀田紀文・今泉文寿・早川裕弌 (2016.04) 大規模崩壊地における土石流の流下と地形変化の関係．中部森林研究, 64, 117-120.
+- 経隆 悠・堀田紀文・今泉文寿・早川裕弌 (2016.04) 大規模崩壊地における土石流の流下と地形変化の関係．中部森林研究, 64, 117-120.
 
 ### 2015
 
@@ -181,7 +181,7 @@ page_class: pubs
 - Stark, C.P., Barbour, J.R., Hayakawa, Y.S., Hattanji, T., Hovius, N., Chen, H., Lin, C-W., Horng M-J., Xu K-Q., Fukahata, Y. (2010.03) The climatic signature of incised river meanders. Science, 327 (5972), 1497-1501. [doi:10.1126/science.1184406](http://dx.doi.org/10.1126/science.1184406)
 - Imaizumi, F., Hattanji, T, Hayakawa, Y.S. (2010.02) Channel initiation by surface and subsurface flows in a steep catchment of the Akaishi Mountains, Japan. Geomorphology, 115, 32-42. [doi:10.1016/j.geomorph.2009.09.026](http://dx.doi.org/10.1016/j.geomorph.2009.09.026)
 - Obanawa, H., Hayakawa, Y.S., Matsukura, Y. (2009.12) Rates of slope decline, talus growth and cliff retreat along the Shomyo River in central Japan: A space-time substitution approach. Geografiska Annaler, 91 (4), 269-278. [doi:10.1111/j.1468-0459.2009.00369.x](http://dx.doi.org/10.1111/j.1468-0459.2009.00369.x)
-- 早川裕弌, 青木 久, 藤永 豪, 前門 晃, 松倉公憲 (2009.07) 澁澤写真を用いた喜界島における台座岩の高さの推定：石灰岩地表面の溶解による低下速度の再検討. 地形, 30 (3), 227-231. [[CiNii](http://ci.nii.ac.jp/naid/110007340610/en/)]
+- 早川裕弌, 青木 久, 藤永 豪, 前門 晃, 松倉公憲 (2009.07) 澄澤写真を用いた喜界島における台座岩の高さの推定：石灰岩地表面の溶解による低下速度の再検討. 地形, 30 (3), 227-231. [[CiNii](http://ci.nii.ac.jp/naid/110007340610/en/)]
 - Hayakawa, Y.S., Oguchi, T. (2009.10) GIS analysis of fluvial knickzone distribution in Japanese mountain watersheds. Geomorphology, 111, 27-37. [doi:10.1016/j.geomorph.2007.11.016](http://dx.doi.org/10.1016/j.geomorph.2007.11.016)
 - Hayakawa, Y.S., Matsukura, Y. (2009.09) Factors influencing the recession rate of Niagara Falls since the 19th century. Geomorphology, 110, 212-216. [doi:10.1016/j.geomorph.2009.04.011](http://dx.doi.org/10.1016/j.geomorph.2009.04.011)
 - Hayakawa, Y.S., Tsumura, H. (2009.03/04) Utilization of laser range finder and differential GPS for high-resolution topographic measurement at Hacıtuğrul Tepe, Turkey. Geoarchaeology, 24 (2), 176-190. [doi:10.1002/gea.20261](http://dx.doi.org/10.1002/gea.20261)
@@ -212,7 +212,7 @@ page_class: pubs
 - 早川裕弌 (2020.03) 3次元地表形状のセンシング：SfM写真測量、レーザ測量、UASの適用とその先へ. 北海道畜産草地学会報, 8, 43-45.
 - 長谷川直子・植木岳雪・早川裕弌 (2019.03) フォーラム：地理学のアウトリーチに関する活動と展望. 地理学評論, 92, 38-39.
 - Giordan, D., Hayakawa, Y.S., Nex, F., Tarolli, P. (2018.11) Preface to the special issue: “The use of remotely piloted aircraft systems (RPAS) in monitoring applications and management of natural hazards.” Natural Hazards and Earth System Sciences, 18, 3085–3087. [doi:10.5194/nhess-18-3085-2018](https://doi.org/10.5194/nhess-18-3085-2018)
-- 辻 誠一郎・早川裕弌・安芸早穂子・吉川昌伸・吉川純子・植田弥生・鈴木 茂・安 昭炫・一木絵理・安室 一（2016）三内丸山遺跡の集落景観の復原と図像化．[特別史跡三内丸山遺跡年報, 20](http://sannaimaruyama.pref.aomori.jp/literature/nenpou/sanmaru-nenpou20.pdf), 36–51.
+- 辛 誠一郎・早川裕弌・安芸早穂子・吉川昌伸・吉川純子・植田弥生・鈴木 茂・安 昭炫・一木絵理・安室 一（一二一六）三内丸山遺跡の集落景観の復原と図像化．[特別史跡三内丸山遺跡年報, 20](http://sannaimaruyama.pref.aomori.jp/literature/nenpou/sanmaru-nenpou20.pdf), 36–51.
 - 早川裕弌 (2015) 地すべりキーワード 101（ワン・オー・ワン）－14－ 地上レーザ測量（TLS）. 日本地すべり学会誌, 52 (5), 261-262. [doi:10.3313/jls.52.261](http://doi.org/10.3313/jls.52.261)
 - 早川裕弌, 小口 高, 齋藤 仁 (2015) 口絵：三陸海岸姉吉地区における津波侵食地形とその測量調査 | Pictorial: Laser scanning survey reveals characteristics of erosional landforms by tsunami waves in the valley at Aneyoshi along the Sanriku Coast. 地学雑誌, 124, viii. [doi:10.5026/jgeography.124.viii](http://doi.org/10.5026/jgeography.124.viii)
 - Hayakawa, Y.S., Oguchi, T., Kobayashi, H.H., Mendoza, R., De Paz, M.N., Badong, J.D., Seto, T., Kondo, Y. (2015) Developing a Prototype of Geospatial Data Sharing and Analysis System for Disaster Management in the Philippines: A Case Study on Typhoon Haiyan (Yolanda). [CSIS Discussion Paper, 139](http://www.csis.u-tokyo.ac.jp/japanese/research_activities/publications/dp/dp.html#no139), 1-24. [[Fulltext PDF](http://www.csis.u-tokyo.ac.jp/dp/139.pdf)]
@@ -229,10 +229,10 @@ page_class: pubs
 - Hayakawa, Y.S. (2007) Construction of Digital Landform Dataset at Kaman-Kalehöyük: Method Improvement by Automated Data Collection of Laser Range Finder. Anatolian Archaeological Studies, 16, 169-176.
 - Hayakawa, Y.S., Kashima, K. (2006) Topographic map construction using a handheld laser range finder and GIS at Kaman-Kalehöyük and Kültepe. Anatolian Archaeological Studies, 15, 191-195.
 - Hayakawa, Y., Aoki, H., Matsukura, Y. (2004) Evaluation of recession rates of Kaminari Falls in the upper Matsukawa River, Takayama Village, Nagano Prefecture. Annual Report of Institute of Geoscience, University of Tsukuba, 30, 21-25.
-- 小口 高, 斉藤亨治, 橋本亜希子, 早川裕一, 山田真之 (2004) 堆積勾配の普遍的ギャップの提唱と扇端における河床勾配の急変との関係. 埼玉大学教育学部地理学研究報告, 24, 74-78.
+- 小口 高, 斎藤亨治, 橋本亜希子, 早川裕一, 山田真之 (2004) 堆積勾配の普遍的ギャップの提唱と扇端における河床勾配の急変との関係. 埼玉大学教育学部地理学研究報告, 24, 74-78.
 - Hayakawa, Y., Lin, Z., Oguchi, T., Suzuki, Y. (2004) Watershed analysis in Geomorphology. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 19-29.
 - 早川裕一, 小口 高 (2004) DEMを活用した河床遷急区間の自動抽出―関東～中部日本の山地河川を例として―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 71-76.
-- 橋本亜希子, 小口 高, 早川裕一, 林 舟, 斉藤亨治 (2004) 扇状地の末端における地形勾配の変化―DEMを用いた検討―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 129-134.
+- 橋本亜希子, 小口 高, 早川裕一, 林 舟, 斎藤亨治 (2004) 扇状地の末端における地形勾配の変化―DEMを用いた検討―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 129-134.
 - 小口 高, Siakeu, J., 畑屋みず穂, 高木哲也, 早川裕一 (2003) 関東～中部日本の8流域における河川懸濁物質濃度の空間分布とその規定要因．財団法人とうきゅう環境浄化財団（平成12～14年度助成調査・試験研究）研究成果報告書「GISを用いた流域分類と流出現象のモデル化に関する研究―多摩川流域丘陵地への適用―」（主任研究者：小口 高）, 129-146.
 - 早川裕一, 松倉公憲 (2003) 口絵3 : 日光,華厳滝の後退速度. 地学雑誌, 112 (4), Plate5-Plate6. [doi:10.5026/jgeography.112.4_Plate5](http://dx.doi.org/10.5026/jgeography.112.4_Plate5)
 - Hayakawa, Y., Matsukura, Y. (2002) Recession rates of waterfalls: a brief review. Annual Report of Institute of Geoscience, University of Tsukuba, 28, 1-4.
