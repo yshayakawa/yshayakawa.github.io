@@ -20,7 +20,7 @@ page_class: pubs
 ### 2026
 
 - 小倉拓郎・早川裕弌・山内啓之・青木賢人・田村裕彦・林 紀代美・中村洋介 (2026.12) 高精細地形教育リソースの構築と地形・地図教育への活用. 地図, 64 (4), 25–33.
-- 早川裕弌・小倉拓郎 (2026) 地形・地理アウトリーチ活動の教育的有効性：高精細地形情報を用いたダンボール地形模型制作の実践例の分析. 地理学論集, 101 (2). [https://doi.org/10.7886/hgs.101.13](https://doi.org/10.7886/hgs.101.13) [[著者最終稿](https://www.dropbox.com/scl/fi/e06xy6brdol6hb6clnlrt/_-_2026acc_-_-_260908.pdf?rlkey=2mazpgyscfwre0wlop6bshayp&dl=0)]
+- 早川裕弌・小倉拓郎 (2026.12) 地形・地理アウトリーチ活動の教育的有効性：高精細地形情報を用いたダンボール地形模型制作の実践例の分析. 地理学論集, 101 (2). [https://doi.org/10.7886/hgs.101.13](https://doi.org/10.7886/hgs.101.13) [[著者最終稿](https://www.dropbox.com/scl/fi/e06xy6brdol6hb6clnlrt/_-_2026acc_-_-_260908.pdf?rlkey=2mazpgyscfwre0wlop6bshayp&dl=0)]
 - Mostafa, Z. I., Islam, M. M., Biswas, S., Kabir, M. N., Hayakawa, Y. S., Ali, M. Y., Islam, M. A., Terao, T. (2026.10) Flash flood susceptibility mapping in the northeastern haor basin of Bangladesh using tree-based ensemble models. Spatial Information Research, 34, 66. [https://doi.org/10.1007/s41324-026-00715-7](https://doi.org/10.1007/s41324-026-00715-7) [[blog](https://envgeo.ees.hokudai.ac.jp/2026/10/22/paper-haor-flash-flood-susceptibility/)]
 - 小倉拓郎・青木賢人・早川裕弌・林 紀代美 (2026.09) 多時期のオルソ画像を活用して地形プロセスを提示した防災学習の実践. 防災教育学研究, 7 (1), 209–214.
 - Takahashi, T., Ogura, T., Iizuka, K., Iwasa, Y., Hayakawa, Y.S., Aoki, T., Matta, N. (2026.09) Rapid fluvial response to meter-scale coseismic coastal uplift during the 2024 Noto Peninsula earthquake. Communications Earth & Environment, 7, 742. [https://doi.org/10.1038/s43247-026-03919-9](https://doi.org/10.1038/s43247-026-03919-9) [[プレスリリース](https://www.hokudai.ac.jp/news/pdf/260916_pr2.pdf)] [[blog](https://envgeo.ees.hokudai.ac.jp/2026/09/16/paper-noto-knickpoint/)]
