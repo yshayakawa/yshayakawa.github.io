@@ -1,4 +1,4 @@
-I study how landforms relate to the spaces people use, such as mountain trails and urban roads and transport, with high-definition measurement and spatial analysis. On trails on Mt. Moiwa and Mt. Rishiri, I measure surface deformation caused by use with LIDAR and smartphones. In urban spaces, I combine location data and terrain data to analyse how buses and bicycles are actually used. Much of this work builds on the master's theses of graduate students.
+I study how landforms relate to the spaces people use, such as mountain trails and urban roads and transport, with high-definition measurement and spatial analysis. On trails on Mt. Moiwa and Mt. Rishiri, I measure surface deformation caused by use with LIDAR and smartphones. In urban spaces, I combine location data and topographic data to analyse how buses and bicycles are actually used. Much of this work builds on the master's theses of graduate students.
 
 <!-- [Figure] example of trail-surface deformation measurement and of an urban-space analysis (to be drawn) -->
 

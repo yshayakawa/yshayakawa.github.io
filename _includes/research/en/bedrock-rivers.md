@@ -39,7 +39,7 @@ Niagara Falls receding
 
 ## Cliff-face change from high-definition surveys
 
-At Kegon Falls (Nikko, Tochigi Prefecture), I measured the shape of the cliff face with terrestrial laser scanning (TLS) to study the terrain change after a collapse of the upper part, the stability of the cliff face, and the recession mechanism (Hayakawa, 2013). I also examined a method that combines TLS with SfM photogrammetry from a UAS to capture cliff-face change over an area (Hayakawa and Obanawa, 2015), and have presented the detection of year-to-year changes of the cliff face at conferences. The same measurement methods were used to estimate volume changes of a bedrock coastal cliff (Hayakawa and Obanawa, 2020). The measurement methods themselves are described on the [high-definition topography]({{ '/en/research/topics/high-definition-topography/' | relative_url }}) page.
+At Kegon Falls (Nikko, Tochigi Prefecture), I measured the shape of the cliff face with terrestrial laser scanning (TLS) to study the topographic change after a collapse of the upper part, the stability of the cliff face, and the recession mechanism (Hayakawa, 2013). I also examined a method that combines TLS with SfM photogrammetry from a UAS to capture cliff-face change over an area (Hayakawa and Obanawa, 2015), and have presented the detection of year-to-year changes of the cliff face at conferences. The same measurement methods were used to estimate volume changes of a bedrock coastal cliff (Hayakawa and Obanawa, 2020). The measurement methods themselves are described on the [high-definition topography]({{ '/en/research/topics/high-definition-topography/' | relative_url }}) page.
 
 ### References
 
