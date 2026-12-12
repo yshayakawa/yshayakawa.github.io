@@ -11,7 +11,7 @@ lang_dir: en
 <a class="pcard" href="{{ '/en/research/topics/high-definition-topography/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-terrain.svg' | relative_url }}" alt=""><span><b>high-definition topography</b><small>LIDAR, SfM, UAS</small></span></a>
 <a class="pcard" href="{{ '/en/research/topics/geoarchaeology/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-dig.svg' | relative_url }}" alt=""><span><b>geoarchaeology</b><small>Sites, palaeolandscapes</small></span></a>
 <a class="pcard" href="{{ '/en/research/topics/urban-natural-spaces/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-talk.svg' | relative_url }}" alt=""><span><b>urban and natural spaces</b><small>Trails, buses, bicycles</small></span></a>
-<a class="pcard" href="{{ '/en/research/topics/education-outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>education and outreach</b><small>Terrain models, VR</small></span></a>
+<a class="pcard" href="{{ '/en/research/topics/education-outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>education and outreach</b><small>Topographic models, VR</small></span></a>
 </div>
 
 <style>

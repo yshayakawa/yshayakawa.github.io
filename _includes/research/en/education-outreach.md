@@ -1,14 +1,14 @@
-I turn high-definition terrain data into teaching materials for school education and community outreach. Terrain models made from 3D prints or cardboard, VR-based field-practice materials, exhibitions and school visits are positioned as ways of returning the results of geomorphology to society.
+I turn high-definition topographic data into teaching materials for school education and community outreach. Topographic models made from 3D prints or cardboard, VR-based field-practice materials, exhibitions and school visits are positioned as ways of returning the results of geomorphology to society.
 
-<!-- [Figure] cardboard terrain-model workshop (photo to be added) -->
+<!-- [Figure] cardboard topographic-model workshop (photo to be added) -->
 
-## Terrain models and high-definition terrain teaching resources
+## Topographic models and high-definition topographic teaching resources
 
-I have developed teaching materials in which cardboard and 3D-printed terrain models are made from high-definition terrain data, and have used them in workshops such as the Hirameki-Tokimeki Science programme (2018–2021). I am also working on their use in landform and map education, and on terrain-model kits for school teachers.
+I have developed teaching materials in which cardboard and 3D-printed topographic models are made from high-definition topographic data, and have used them in workshops such as the Hirameki-Tokimeki Science programme (2018–2021). I am also working on their use in landform and map education, and on topographic-model kits for school teachers.
 
 ## Education with VR and 3D geospatial information
 
-These materials let students learn about terrain even when they cannot visit the site, for example VR materials for field practice and an app for walking through archaeological remains using 3D geospatial information.
+These materials let students learn about topography even when they cannot visit the site, for example VR materials for field practice and an app for walking through archaeological remains using 3D geospatial information.
 
 ## Exhibitions and school visits
 
