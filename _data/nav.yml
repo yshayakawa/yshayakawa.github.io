@@ -1,47 +1,76 @@
 - title: home
+  ja: ホーム
   url: /
 - title: about
+  ja: 自己紹介
   url: /about/
   children:
     - title: lab members
+      ja: 研究室・学生募集
       url: /about/lab-members/
     - title: contact
+      ja: 連絡先
       url: /about/contact/
 - title: research
+  ja: 研究
   url: /research/
   children:
     - title: topics
+      ja: 研究トピック
       url: /research/topics/
       children:
         - title: bedrock rivers
+          ja: 岩盤河川地形
           url: /research/topics/bedrock-rivers/
         - title: high-definition topography
+          ja: 高精細地形計測
           url: /research/topics/high-definition-topography/
         - title: geoarchaeology
+          ja: 地考古学
           url: /research/topics/geoarchaeology/
+        - title: urban and natural spaces
+          ja: 都市空間・自然空間
+          jponly: true
+          url: /research/topics/urban-natural-spaces/
+        - title: education and outreach
+          ja: 教育・アウトリーチ
+          jponly: true
+          url: /research/topics/education-outreach/
     - title: grants
+      ja: 外部資金
       url: /research/grants/
     - title: reviews
+      ja: 査読・編集履歴
       url: /research/reviews/
 - title: publications
+  ja: 研究業績
   url: /publications/
   children:
     - title: journal articles / book chapters
+      ja: 論文・書籍の章
       url: /publications/journal/
     - title: presentations
+      ja: 学会発表・講演
       url: /publications/presentations/
     - title: other publications
+      ja: その他の出版物
       url: /publications/other/
 - title: education/outreach
+  ja: 教育・アウトリーチ
   url: /education/
   children:
     - title: lectures
+      ja: 講義
       url: /education/lectures/
     - title: thesis
+      ja: 学位論文
       url: /education/thesis/
     - title: outreach
+      ja: アウトリーチ
       url: /education/outreach/
 - title: photographs
+  ja: 写真
   url: /photographs/
 - title: misc
+  ja: その他
   url: /misc/

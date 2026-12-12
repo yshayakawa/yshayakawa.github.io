@@ -1,4 +1,4 @@
-{% assign ld = page.lang_dir %}{% if ld %}{% assign pre = ld | prepend: '/' %}{% assign base = page.url | slice: 3, 200 %}{% else %}{% assign pre = '/en' %}{% assign base = '/' %}{% endif %}{% assign ptitle = site.data.title_ja[page.url] | default: page.title %}<!DOCTYPE html>
+{% assign ld = page.lang_dir %}{% if ld %}{% assign pre = ld | prepend: '/' %}{% assign base = page.url | slice: 3, 200 %}{% else %}{% assign pre = '/en' %}{% assign base = '/' %}{% endif %}{% assign ptitle = site.data.title_ja[page.url] | default: page.title %}{% if ld == 'jp' %}{% assign ptitle = ptitle | split: ' ' | first %}{% endif %}<!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang }}">
 <head>
   <meta charset="utf-8">
@@ -7,6 +7,7 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/extra.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/headings.css' | relative_url }}">
 </head>
 <body>
 
@@ -37,14 +38,14 @@
       {% for c in item.children %}{% if c.url == base %}{% assign act = true %}{% endif %}{% endfor %}
       {% if item.url == '/' %}{% assign href = '/' %}{% else %}{% assign href = pre | append: item.url %}{% endif %}
       <li{% if act %} class="active"{% endif %}>
-        <a href="{{ href | relative_url }}">{{ item.title }}</a>
+        <a href="{{ href | relative_url }}">{% if ld == 'jp' and item.ja %}{{ item.ja }}{% else %}{{ item.title }}{% endif %}</a>
         {% if item.children %}
         <ul>
           {% for c in item.children %}
-          <li><a href="{{ pre | append: c.url | relative_url }}">{{ c.title }}</a></li>
-          {% for g in c.children %}
-          <li class="l2"><a href="{{ pre | append: g.url | relative_url }}">{{ g.title }}</a></li>
-          {% endfor %}
+          <li><a href="{{ pre | append: c.url | relative_url }}">{% if ld == 'jp' and c.ja %}{{ c.ja }}{% else %}{{ c.title }}{% endif %}</a></li>
+          {% for g in c.children %}{% if g.jponly and ld != 'jp' %}{% else %}
+          <li class="l2"><a href="{{ pre | append: g.url | relative_url }}">{% if ld == 'jp' and g.ja %}{{ g.ja }}{% else %}{{ g.title }}{% endif %}</a></li>
+          {% endif %}{% endfor %}
           {% endfor %}
         </ul>
         {% endif %}
@@ -55,7 +56,7 @@
 </div>
 
 <div class="row3">
-  <main class="wrap{% if page.page_class %} {{ page.page_class }}{% endif %}" id="container">
+  <main class="wrap{% if page.page_class %} {{ page.page_class }}{% endif %}{% if page.url contains '/research/topics/' %} topicpage{% endif %}" id="container">
     {% if ptitle and page.url != "/" %}<h1 class="pagetitle">{{ ptitle }}</h1>{% endif %}
     {{ content }}
   </main>
@@ -86,6 +87,18 @@
     })(items[i]);
   }
   document.addEventListener('click', function (e) { if (!e.target.closest('#topnav')) closeAll(null); });
+})();
+</script>
+<script>
+/* Topic pages: links to external sites (projects, DOIs, etc.) open in a new window and are marked with an arrow. */
+(function () {
+  var main = document.getElementById('container');
+  if (!main || !main.classList.contains('topicpage')) return;
+  Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
+    if (a.hostname && a.hostname !== location.hostname && /^https?:$/.test(a.protocol)) {
+      a.target = '_blank'; a.rel = 'noopener noreferrer'; a.classList.add('extlink');
+    }
+  });
 })();
 </script>
 {% if page.page_class == 'pubs' %}

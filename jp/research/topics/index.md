@@ -6,7 +6,7 @@ lang: ja
 lang_dir: jp
 ---
 
-<div class="pgrid pgrid5">
+<div class="pgrid pgrid3">
 <a class="pcard" href="{{ '/jp/research/topics/bedrock-rivers/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-river.svg' | relative_url }}" alt=""><span><b>岩盤河川</b><small>滝、遷急区間</small></span></a>
 <a class="pcard" href="{{ '/jp/research/topics/high-definition-topography/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-terrain.svg' | relative_url }}" alt=""><span><b>高精細</b><small>LIDAR、SfM、UAS</small></span></a>
 <a class="pcard" href="{{ '/jp/research/topics/geoarchaeology/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-dig.svg' | relative_url }}" alt=""><span><b>地考古学</b><small>遺跡、古景観</small></span></a>
@@ -15,10 +15,8 @@ lang_dir: jp
 </div>
 
 <style>
-.pgrid.pgrid5{grid-template-columns:repeat(5,1fr);gap:12px}
-.pgrid5 .pcard b{display:block}
-@media (max-width:760px){.pgrid.pgrid5{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:420px){.pgrid.pgrid5{grid-template-columns:1fr}}
+.pgrid.pgrid3{grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:700px){.pgrid.pgrid3{grid-template-columns:1fr}}
 </style>
 
 {% include visual-assets.html %}

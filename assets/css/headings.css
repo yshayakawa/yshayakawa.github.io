@@ -1,0 +1,16 @@
+/* Section headings: H2 = strong band, H3 = lighter underline. Both bold.
+   Applies to research topic pages and to the publication pages. */
+html body #container.topicpage h2,
+html body #container.pubs h2 { margin: 2.2em 0 .8em; padding: 6px 14px; font-size: 1.3em; font-weight: bold; color: #fff; background: #777; border-left: 10px solid #f71c54; border-bottom: 0; }
+html body #container.topicpage h3,
+html body #container.pubs h3 { margin: 1.8em 0 .6em; padding: 2px 0 3px 10px; font-size: 1.12em; font-weight: bold; color: #333; background: none; border-left: 4px solid #f71c54; border-bottom: 1px solid #ccc; }
+html body #container.topicpage h2 + h3,
+html body #container.pubs h2 + h3 { margin-top: 1em; }
+
+/* Links in topic pages: coloured, and external ones open in a new window with an arrow */
+html body #container.topicpage a { color: #c4163f; text-decoration: underline; text-underline-offset: 2px; }
+html body #container.topicpage a:visited { color: #8e3a55; }
+html body #container.topicpage a:hover { color: #f71c54; text-decoration: none; }
+html body #container.topicpage a.extlink::after { content: "\2197"; display: inline-block; margin-left: .15em; font-size: .85em; text-decoration: none; }
+html body #container.topicpage a.pcard, html body #container.topicpage a.pcard:visited { color: #222; text-decoration: none; }
+html body #container.topicpage a.pcard:hover { text-decoration: none; }

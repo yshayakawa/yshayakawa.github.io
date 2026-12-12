@@ -1,7 +1,9 @@
 # 日本語ページのタイトル上書き（キー = ページのURL）。
 # 本文が大きいページ（front matter を書き換えにくいもの）だけここで指定している。
 # 通常のページは各 .md の front matter の title: に「日本語 english」の形で直接書く。
+# 日本語ページでは、タイトルの最初の空白より前（日本語部分）だけを表示する。
 "/jp/about/": "自己紹介 about"
 "/jp/publications/journal/": "論文・書籍の章 journal articles / book chapters"
 "/jp/publications/presentations/": "学会発表・講演 presentations"
 "/jp/publications/other/": "その他の出版物 other publications"
+"/jp/photographs/": "写真 photographs"
