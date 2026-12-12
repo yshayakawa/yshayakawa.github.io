@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 学位論文 thesis
+title: 学位論文
 permalink: /jp/education/thesis/
 lang: ja
 lang_dir: jp
