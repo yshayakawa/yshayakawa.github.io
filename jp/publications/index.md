@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 業績 publications
+title: 研究業績
 permalink: /jp/publications/
 lang: ja
 lang_dir: jp
