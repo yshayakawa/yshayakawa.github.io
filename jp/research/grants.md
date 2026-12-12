@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 外部資金 grants
+title: 外部資金
 permalink: /jp/research/grants/
 lang: ja
 lang_dir: jp
