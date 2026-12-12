@@ -6,4 +6,4 @@ lang: en
 lang_dir: en
 ---
 
-{% include research/geoarchaeology.md %}
+{% include research/en/geoarchaeology.md %}
