@@ -1,4 +1,4 @@
-I develop and apply methods for measuring terrain at centimetre to few-centimetre resolution with laser scanning, SfM photogrammetry and UAS-LIDAR. Starting with terrestrial laser scanning around 2008, and moving through small UAS with SfM to recent UAS-LIDAR, mobile LIDAR and smartphone LIDAR, I have broadened the targets along with the tools, detecting terrain change and measuring sediment movement. Educational and outreach uses of these data are described in [Education and outreach]({{ '/en/education/outreach/' | relative_url }}).
+I develop and apply methods for measuring topography at centimetre to few-centimetre resolution with laser scanning, SfM photogrammetry and UAS-LIDAR. Starting with terrestrial laser scanning around 2008, and moving through small UAS with SfM to recent UAS-LIDAR, mobile LIDAR and smartphone LIDAR, I have broadened the targets along with the tools, detecting topographic change and measuring sediment movement. Educational and outreach uses of these data are described in [Education and outreach]({{ '/en/education/outreach/' | relative_url }}).
 
 ### Reviews
 
@@ -53,7 +53,7 @@ SfM multi-view stereo photogrammetry (SfM) has also spread rapidly in the earth 
 
 ## UAS-LIDAR, mobile LIDAR and multi-temporal analysis {#lidar}
 
-I work on UAS-borne LIDAR surveys and on multi-temporal analysis that compares data from different dates. At landslide scars, creeping landslides and debris-flow initiation zones, such as the Ohya landslide, I examine how to derive terrain change and sediment production from point-cloud and DEM differences. I also work on time-series modelling of survey data (Newman and Hayakawa, 2025, 2026) and on estimating the three-dimensional motion of landslides (Newman et al., 2025).
+I work on UAS-borne LIDAR surveys and on multi-temporal analysis that compares data from different dates. At landslide scars, creeping landslides and debris-flow initiation zones, such as the Ohya landslide, I examine how to derive topographic change and sediment production from point-cloud and DEM differences. I also work on time-series modelling of survey data (Newman and Hayakawa, 2025, 2026) and on estimating the three-dimensional motion of landslides (Newman et al., 2025).
 
 <!-- [Figure] multi-temporal difference map of the Ohya landslide (to be drawn) -->
 
