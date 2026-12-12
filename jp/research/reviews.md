@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 査読・編集履歴 reviews
+title: 査読・編集履歴
 permalink: /jp/research/reviews/
 lang: ja
 lang_dir: jp
