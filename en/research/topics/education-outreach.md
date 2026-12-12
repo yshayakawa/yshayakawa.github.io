@@ -6,7 +6,9 @@ lang: en
 lang_dir: en
 ---
 
-I turn high-definition topographic data into teaching materials for school education and community outreach. Topographic models made from 3D prints or cardboard, VR-based field-practice materials, exhibitions and school visits are positioned as ways of returning the results of geomorphology to society.
+> see also: Courses, exhibitions and media activities are listed under [education/outreach]({{ '/en/education/' | relative_url }}).
+
+I turn high-definition topographic data into teaching materials for school education and community outreach. Topographic models made from 3D prints or cardboard, VR-based field-practice materials, exhibitions and school visits are positioned as ways of returning the results of geomorphology to society. I treat education and outreach not only as practice but also as a subject of research in its own right.
 
 <!-- [Figure] cardboard topographic-model workshop (photo to be added) -->
 
