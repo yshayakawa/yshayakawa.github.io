@@ -11,7 +11,7 @@ lang_dir: jp
 <div class="pgrid">
 <a class="pcard" href="{{ '/jp/education/lectures/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-talk.svg' | relative_url }}" alt=""><span><b>lectures</b><small>授業担当</small></span></a>
 <a class="pcard" href="{{ '/jp/education/thesis/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>thesis</b><small>学位論文の指導・審査</small></span></a>
-<a class="pcard" href="{{ '/jp/education/outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-media.svg' | relative_url }}" alt=""><span><b>outreach</b><small>展示・公開講座・メディア</small></span></a>
+<a class="pcard" href="{{ '/jp/education/outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-outreach.svg' | relative_url }}" alt=""><span><b>outreach</b><small>展示・公開講座・メディア</small></span></a>
 </div>
 
 {% include visual-assets.html %}

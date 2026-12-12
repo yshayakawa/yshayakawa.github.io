@@ -11,7 +11,7 @@ Faculty member of the [Division of Environmental Science Development](https://ww
 <div class="pgrid">
 <a class="pcard" href="{{ '/en/education/lectures/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-talk.svg' | relative_url }}" alt=""><span><b>lectures</b><small>Courses taught</small></span></a>
 <a class="pcard" href="{{ '/en/education/thesis/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>thesis</b><small>Thesis supervision and examination</small></span></a>
-<a class="pcard" href="{{ '/en/education/outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-media.svg' | relative_url }}" alt=""><span><b>outreach</b><small>Exhibitions, public lectures and media</small></span></a>
+<a class="pcard" href="{{ '/en/education/outreach/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-outreach.svg' | relative_url }}" alt=""><span><b>outreach</b><small>Exhibitions, public lectures and media</small></span></a>
 </div>
 
 {% include visual-assets.html %}
