@@ -58,7 +58,7 @@ SfM多視点ステレオ写真測量（通称SfM）は、近年急速に地球�
 
 [![](/assets/img/904b1d9193d3.jpg)onishiyama landslide foothill - 3D model by yuichi hayakawa (@yshaya)14.0813 - onishiyama landslide foothill - 3D model by yuichi hayakawa (@yshaya)](https://sketchfab.com/models/1016e7f475b34f27ae0d64dbed222bc6?utm_source=oembed&utm_medium=embed&utm_campaign=1016e7f475b34f27ae0d64dbed222bc6)
 
-[![](/assets/img/1bf9ca79421d.jpg)onishiyama landslide foothill (untextured) - 3D model by yuichi hayakawa (@yshaya)14.0813 - onishiyama landslide foothill (untextured) - 3D model by yuichi hayakawa (@yshaya)](https://sketchfab.com/models/458f6ef68b364d7a90edf6b4a81129eb?utm_source=oembed&utm_medium=embed&utm_campaign=1bf9ca79421d)
+[![](/assets/img/1bf9ca79421d.jpg)onishiyama landslide foothill (untextured) - 3D model by yuichi hayakawa (@yshaya)14.0813 - onishiyama landslide foothill (untextured) - 3D model by yuichi hayakawa (@yshaya)](https://sketchfab.com/models/458f6ef68b364d7a90edf6b4a81129eb?utm_source=oembed&utm_medium=embed&utm_campaign=458f6ef68b364d7a90edf6b4a81129eb)
 
 ## UAS-LIDAR・モバイルLIDAR・多時期解析 / UAS-LIDAR and multi-temporal analysis {#lidar}
 
