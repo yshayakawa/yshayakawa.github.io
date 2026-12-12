@@ -30,11 +30,9 @@
           url: /research/topics/geoarchaeology/
         - title: urban and natural spaces
           ja: 都市空間・自然空間
-          jponly: true
           url: /research/topics/urban-natural-spaces/
         - title: education and outreach
           ja: 教育・アウトリーチ
-          jponly: true
           url: /research/topics/education-outreach/
     - title: grants
       ja: 外部資金
