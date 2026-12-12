@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 研究トピック topics
+title: 研究トピック
 permalink: /jp/research/topics/
 lang: ja
 lang_dir: jp
