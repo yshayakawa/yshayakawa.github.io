@@ -83,7 +83,7 @@ Sulaymaniyah
 
 - Odaka, T., Maeda, O., Miki, T., Hayakawa, Y.S., Itahashi, Y., Oda, M., Salih, R., Hama Gharib, H. (2025.03) Halaf and Late Chalcolithic occupations at Shakar Tepe in the Shahrizor Plain, Iraqi Kurdistan: Preliminary report of the 2023 excavations. Archaeological Research in Asia, 41, 100592. [https://doi.org/10.1016/j.ara.2025.100592](https://doi.org/10.1016/j.ara.2025.100592)
 - Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y. S., Nishiaki, Y., Mohammed, N. A., Rasheed, K. (2023.05) Late Prehistoric Investigations at Shakar Tepe, the Shahrizor Plain, Iraqi Kurdistan: Preliminary Results of the First Season (2019). Proceedings of the 12th International Congress on the Archaeology of the Ancient Near East, 2, 415-428. Wiesbaden: Harrassowitz Verlag. [https://doi.org/10.13173/9783447119030.415](https://doi.org/10.13173/9783447119030.415)
-- Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y.S., Nishiaki, Y., Mohammed, N.A., Rasheed, K. (2020.12) Late Neolithic in the Shahrizor Plain: New Excavations at Shakar Tepe, 2019. [Neo-Lithics](https://www.exoriente.org/downloads/neolithics.php), 2020, 53-57.
+- Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y.S., Nishiaki, Y., Mohammed, N.A., Rasheed, K. (2020.12) Late Neolithic in the Shahrizor Plain, Iraqi Kurdistan: New Excavations at Shakar Tepe, 2019. [Neo-Lithics](https://www.exoriente.org/downloads/neolithics.php), 2020, 53-57.
 
 ### Japan / 日本
 
