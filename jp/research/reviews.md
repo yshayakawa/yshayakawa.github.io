@@ -10,7 +10,7 @@ lang_dir: jp
 
 ## 関連記事
 
-- [「査読」の見える化（PEPS Editors' Blog, 2017）](https://pepsjpgu.blogspot.com/2017/07/blog-post.html)：自身の査読履歴の記録と可視化について
+- [「査読」の見える化（PEPS Editors' Blog, 2017）](https://pepsjpgu.blogspot.com/2017/07/blog-post.html){:target="_blank"}：自身の査読履歴の記録と可視化について
 
 ## 査読を担当した学術誌
 
