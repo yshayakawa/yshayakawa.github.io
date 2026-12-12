@@ -83,7 +83,7 @@ Sulaymaniyah
 
 - Odaka, T., Maeda, O., Miki, T., Hayakawa, Y.S., Itahashi, Y., Oda, M., Salih, R., Hama Gharib, H. (2025.03) Halaf and Late Chalcolithic occupations at Shakar Tepe in the Shahrizor Plain, Iraqi Kurdistan: Preliminary report of the 2023 excavations. Archaeological Research in Asia, 41, 100592. [https://doi.org/10.1016/j.ara.2025.100592](https://doi.org/10.1016/j.ara.2025.100592)
 - Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y. S., Nishiaki, Y., Mohammed, N. A., Rasheed, K. (2023.05) Late Prehistoric Investigations at Shakar Tepe, the Shahrizor Plain, Iraqi Kurdistan: Preliminary Results of the First Season (2019). Proceedings of the 12th International Congress on the Archaeology of the Ancient Near East, 2, 415-428. Wiesbaden: Harrassowitz Verlag. [https://doi.org/10.13173/9783447119030.415](https://doi.org/10.13173/9783447119030.415)
-- Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y.S., Nishiaki, Y., Mohammed, N.A., Rasheed, K. (2020.12) Late Neolithic in the Shahrizor Plain, Iraqi Kurdistan: New Excavations at Shakar Tepe, 2019. [Neo-Lithics](https://www.exoriente.org/downloads/neolithics.php), 2020, 53-57.
+- Odaka, T., Maeda, O., Shimogama, K., Hayakawa, Y.S., Nishiaki, Y., Mohammed, N.A., Rasheed, K. (2020.12) Late Neolithic in the Shahrizor Plain: New Excavations at Shakar Tepe, 2019. [Neo-Lithics](https://www.exoriente.org/downloads/neolithics.php), 2020, 53-57.
 
 ### Japan / 日本
 
@@ -94,4 +94,4 @@ Sulaymaniyah
 - Hayakawa, Y.S., Ogura, T., Tamura, Y., Oguchi, C.T., Shimizu, K. (2020.06) Three-dimensional point cloud data by terrestrial laser scanning for conservation of an artificial cave. In: Parise, M., Varriale, R. (eds.) Damage assessment and conservation of underground spaces as valuable resources for human activities in Italy and Japan, Opera Ipogea (Journal of Speleology in Artificial Cavities), Numero Speciale 2020, 67-74. ISSN 1970-9692
 - Tamura, Y., Oguchi, C.T., Hayakawa, Y.S., Ogata, K., Ogura, T., Morita, M. (2020.06) Multidisciplinary conservation activities and community development based on the Yokohama City registered historic site “Taya Cave”. In: Parise, M., Varriale, R. (eds.) Damage assessment and conservation of underground spaces as valuable resources for human activities in Italy and Japan, Opera Ipogea (Journal of Speleology in Artificial Cavities), Numero Speciale 2020, 75-84. ISSN 1970-9692
 - 早川裕弌・安芸早穂子・辻 誠一郎 (2018.05) 古景観の復原における3次元景観情報を用いた地理的想像の喚起. E-journal GEO, 13 (1), 236-250. [https://doi.org/10.4157/ejgeo.13.236](https://doi.org/10.4157/ejgeo.13.236)
-- 辻 誠一郎・早川裕弌・安芸早穂子・吉川昌伸・吉川純子・植田弥生・鈴木 茂・安 昭炫・一木絵理・安室 一（2016）三内丸山遺跡の集落景観の復元と図像化．[特別史跡三内丸山遺跡年報, 20](http://sannaimaruyama.pref.aomori.jp/literature/nenpou/sanmaru-nenpou20.pdf), 36–51.
+- 辻 誠一郎・早川裕弌・安芸早穂子・吉川昌伸・吉川純子・植田弥生・鈴木 茂・安 昭炫・一木絵理・安室 一（2016）三内丸山遺跡の集落景観の復原と図像化．[特別史跡三内丸山遺跡年報, 20](http://sannaimaruyama.pref.aomori.jp/literature/nenpou/sanmaru-nenpou20.pdf), 36–51.
