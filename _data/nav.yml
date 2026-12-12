@@ -2,7 +2,7 @@
   ja: ホーム
   url: /
 - title: about
-  ja: 自己紹介
+  ja: プロフィール
   url: /about/
   children:
     - title: lab members

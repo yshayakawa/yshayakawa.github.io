@@ -39,7 +39,7 @@ lang_dir: jp
 <div class="card" markdown="1">
 小型無人航空機等の地球環境科学的活用
 
-鳥の目・虫の目から地表を眨めてみませんか？
+鳥の目・虫の目から地表を眺めてみませんか？
 
 [研究紹介 »]({{ '/jp/research/topics/high-definition-topography/' | relative_url }}#sfm)
 </div>
@@ -57,13 +57,15 @@ lang_dir: jp
 
 古代の人々がどう暮らしていたのか、体感してみませんか？
 
-[展示・活動 »]({{ '/jp/education/outreach/' | relative_url }}#exhibitions)
+[研究紹介 »]({{ '/jp/research/topics/geoarchaeology/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
 歩行，自転車，ランニング等のアクティビティと環境要因
 
 地形や環境が人の行動にどう影響しているか調べてみませんか？
+
+[研究紹介 »]({{ '/jp/research/topics/urban-natural-spaces/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
@@ -71,7 +73,7 @@ lang_dir: jp
 
 専門知識を生かして多くの人と思考を共有してみませんか？
 
-[アウトリーチ »]({{ '/jp/education/outreach/' | relative_url }})
+[研究紹介 »]({{ '/jp/research/topics/education-outreach/' | relative_url }})
 </div>
 
 <div class="card" markdown="1">
