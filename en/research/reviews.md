@@ -10,7 +10,7 @@ review and editorial history for journal articles and book chapters
 
 ## related article
 
-- [Visualization of peer review records (PEPS Editors' Blog, 2017)](https://pepsjpgu.blogspot.com/2017/07/visualization-of-peer-review-records.html): on recording and visualizing my own peer review history
+- [Visualization of peer review records (PEPS Editors' Blog, 2017)](https://pepsjpgu.blogspot.com/2017/07/visualization-of-peer-review-records.html){:target="_blank"}: on recording and visualizing my own peer review history
 
 ## journals served as reviewer
 
