@@ -7,7 +7,7 @@ lang_dir: jp
 ---
 
 <div class="pgrid">
-<a class="pcard" href="{{ '/jp/research/topics/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-terrain.svg' | relative_url }}" alt=""><span><b>topics</b><small>研究トピック（岩盤河川・高精細地形・地考古学）</small></span></a>
+<a class="pcard" href="{{ '/jp/research/topics/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-terrain.svg' | relative_url }}" alt=""><span><b>topics</b><small>研究トピック（岩盤河川・高精細・地考古学・都市／自然空間・教育）</small></span></a>
 <a class="pcard" href="{{ '/jp/research/grants/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-grant.svg' | relative_url }}" alt=""><span><b>grants</b><small>競争的資金等</small></span></a>
 <a class="pcard" href="{{ '/jp/research/reviews/' | relative_url }}"><img src="{{ '/assets/img/pict/pict-book.svg' | relative_url }}" alt=""><span><b>reviews</b><small>査読・編集履歴</small></span></a>
 </div>
