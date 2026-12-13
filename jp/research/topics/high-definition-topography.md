@@ -84,6 +84,6 @@ Hayakawa, Y., Oguchi, T. (2005.07) Evaluation of gravel sphericity and roundness
 
 ## data infrastructure / データ基盤 {#data}
 
-計測データを共有・再利用するためのデータ基盤（HiMESD／MHESD）の整備を進めている。3DモデルはSketchfabで公開している。
+計測データを共有・再利用するためのデータ基盤（HiMESD／MHESD）の整備を進めている。
 
 <!-- 【要追記】HiMESD／MHESDの説明とリンク -->
