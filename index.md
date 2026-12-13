@@ -24,9 +24,11 @@ permalink: /
 
 Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; various fields of study in physical geography, geosciences and geospatial information science (GIS) are of my research interest.
 
+[more &raquo;]({{ '/en/research/' | relative_url }})
+
 <span class="ja">地形学、地考古学、空間情報解析を中心に、自然地理学や地球科学、空間情報科学に関するさまざまな研究を行っています。</span>
 
-[more &raquo;]({{ '/en/research/' | relative_url }})
+[もっと見る &raquo;]({{ '/jp/research/' | relative_url }})
 
 ## updates
 
