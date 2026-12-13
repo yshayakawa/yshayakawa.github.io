@@ -101,6 +101,54 @@
   });
 })();
 </script>
+<script>
+/* Topic pages: consecutive images / videos are gathered into a tile grid, caption under each tile. */
+(function () {
+  var main = document.getElementById('container');
+  if (!main || !main.classList.contains('topicpage')) return;
+  function isFig(el) {
+    if (el.tagName === 'FIGURE' && el.classList.contains('vid')) return true;
+    if (el.tagName !== 'P' || el.children.length !== 1) return false;
+    var c = el.children[0];
+    return (c.tagName === 'IMG') || (c.tagName === 'A' && c.querySelector('img') && c.children.length === 1);
+  }
+  function tile(el) {
+    if (el.tagName === 'FIGURE') {
+      el.classList.add('figtile');
+      var f = el.querySelector('iframe');
+      if (f && !f.parentNode.classList.contains('vframe')) {
+        var w = document.createElement('div'); w.className = 'vframe';
+        f.parentNode.insertBefore(w, f); w.appendChild(f);
+      }
+      return el;
+    }
+    var a = el.querySelector('a'), img = el.querySelector('img');
+    var cap = '';
+    if (a) {
+      Array.prototype.slice.call(a.childNodes).forEach(function (n) {
+        if (n !== img) { cap += n.textContent; a.removeChild(n); }
+      });
+    }
+    cap = cap.replace(/\s+/g, ' ').trim() || (img.getAttribute('alt') || '').trim();
+    var fig = document.createElement('figure'); fig.className = 'figtile';
+    fig.appendChild(a || img);
+    if (cap) { var fc = document.createElement('figcaption'); fc.textContent = cap; fig.appendChild(fc); }
+    return fig;
+  }
+  var run = [];
+  function flush() {
+    if (!run.length) return;
+    var g = document.createElement('div'); g.className = 'figgrid';
+    run[0].parentNode.insertBefore(g, run[0]);
+    run.forEach(function (el) { g.appendChild(tile(el)); });
+    run = [];
+  }
+  Array.prototype.slice.call(main.children).forEach(function (el) {
+    if (isFig(el)) run.push(el); else flush();
+  });
+  flush();
+})();
+</script>
 {% if page.page_class == 'pubs' %}
 <script>
 /* Publications: numbers are generated here. Within each H2 group the top (newest) entry gets the largest number, the bottom one gets 1.
