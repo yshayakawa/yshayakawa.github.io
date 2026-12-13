@@ -85,7 +85,7 @@ review and editorial history for journal articles and book chapters (2006–2026
 | journal | count |
 |:--|--:|
 | Geomorphology | 887 |
-| Progress in Earth and Planetary Science | 4 |
+| Progress in Earth and Planetary Science | 17 |
 | Natural Hazards and Earth System Sciences | 4 |
 | E-journal GEO | 1 |
-| **Total** | **896** |
+| **Total** | **909** |
