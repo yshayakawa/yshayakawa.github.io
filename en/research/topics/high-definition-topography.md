@@ -30,11 +30,9 @@ Terrestrial laser scanning (TLS) has spread rapidly in the earth sciences as a w
 - Hayakawa, Y.S., Oguchi, T., Saito, H., Kobayashi, A., Komatsu, G., Goto, K. (2015.04) Characteristics of erosional morphology by tsunami waves along the Sanriku Coast, northeastern Japan: Analysis using terrestrial laser scanning. Journal of Geography (Chigaku Zasshi), 124 (2), 241-258. (in Japanese with English abstract) [doi:10.5026/jgeography.124.241](http://doi.org/10.5026/jgeography.124.241)
 - Hayakawa, Y.S. (2013.08) Stability analysis of cliff face around Kegon Falls in Nikko, eastern Japan: an implication to its erosional mechanisms. [International Journal of Geosciences](http://www.scirp.org/journal/PaperInformation.aspx?PaperID=36028), 4 (6A2), 8-16. [doi:10.4236/ijg.2013.46A2002](http://dx.doi.org/10.4236/ijg.2013.46A2002)
 
-[![](/assets/img/77f14a62feb2.jpg)](https://www.flickr.com/photos/tagiru/7566839800)
+<figure class="vid"><a href="https://www.flickr.com/photos/tagiru/7566839800"><img src="/assets/img/77f14a62feb2.jpg" alt=""></a><figcaption><a href="https://www.flickr.com/photos/tagiru/7566839800">Flickr</a> / <a href="http://geomorphoto.blogspot.jp/2014/05/stalactites-developed-in-abukuma-karst.html">Blog</a></figcaption></figure>
 
-### Abukuma Cave, Fukushima
-
-[![](/assets/img/19f5f789b90f.jpg)Takine-Goten in Abukuma Cave, Fukushima, Japan - Download Free 3D model by yuichi hayakawa (@yshaya)3D point-cloud model of Takine-Goten in Abukuma Cave, made by TLS http://geomorphoto.blogspot.jp/2014/05/stalactites-developed-in-abukuma-karst.html https://flic.kr/p/cwE2Rb 150214 point spacing 4 cm - Takine-Goten in Abukuma Cave, Fukushima, Japan - Download Free 3D model by yuichi hayakawa (@yshaya)](https://sketchfab.com/models/cc24c0e3e5614062a32872fec53df634?utm_source=oembed&utm_medium=embed&utm_campaign=cc24c0e3e5614062a32872fec53df634)
+<figure class="vid"><a href="https://sketchfab.com/models/cc24c0e3e5614062a32872fec53df634"><img src="/assets/img/19f5f789b90f.jpg" alt=""></a><figcaption><a href="https://sketchfab.com/models/cc24c0e3e5614062a32872fec53df634">Sketchfab</a>: 3D point-cloud model of Takine-Goten (TLS)</figcaption></figure>
 
 ## Structure-from-Motion (SfM) photogrammetry {#sfm}
 
