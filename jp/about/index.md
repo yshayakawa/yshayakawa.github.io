@@ -6,11 +6,11 @@ lang: ja
 lang_dir: jp
 ---
 
-Associate Professor at [Faculty of Environmental Earth Science](https://www.ees.hokudai.ac.jp/?page_id=4726&lang=en), [Hokkaido University](https://www.global.hokudai.ac.jp/)[北海道大学](https://www.hokudai.ac.jp/) [大学院地球環境科学研究院](https://www.ees.hokudai.ac.jp/?page_id=4724) [統合環境科学部門](https://www.ees.hokudai.ac.jp/kigaku/?page_id=47) [環境地理学分野](https://envgeo.ees.hokudai.ac.jp/) 准教授
+[北海道大学](https://www.hokudai.ac.jp/) [大学院地球環境科学研究院](https://www.ees.hokudai.ac.jp/?page_id=4724) [統合環境科学部門](https://www.ees.hokudai.ac.jp/kigaku/?page_id=47) [環境地理学分野](https://envgeo.ees.hokudai.ac.jp/) 准教授
 
 Editor-in-Chief for [Geomorphology](https://www.sciencedirect.com/journal/geomorphology)
 
-visiting researcher at Center for Spatial Information Science, The University of Tokyo東京大学空間情報科学研究センター 客員研究員
+東京大学空間情報科学研究センター 客員研究員
 
 <div class="pbtns">
 <a href="https://orcid.org/0000-0003-2053-8986" target="_blank" rel="noopener noreferrer">ORCID</a>
