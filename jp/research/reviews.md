@@ -85,7 +85,7 @@ page_class: pubs
 | 学術誌 | 件数 |
 |:--|--:|
 | Geomorphology | 887 |
-| Progress in Earth and Planetary Science | 17 |
+| Progress in Earth and Planetary Science | 21 |
 | Natural Hazards and Earth System Sciences | 4 |
 | E-journal GEO | 1 |
-| **合計** | **909** |
+| **合計** | **913** |
