@@ -7,7 +7,8 @@ lang_dir: jp
 page_class: pubs
 ---
 
-学術誌・専門書籍の査読・編集履歴（2026年12月時点の通算件数）。査読履歴の記録と可視化については[「査読」の見える化（PEPS Editors' Blog, 2017）↗](https://pepsjpgu.blogspot.com/2017/07/blog-post.html){:target="_blank"}も参照。
+学術誌・専門書籍の査読・編集履歴（2006〜2026.12.12時点）。  
+▶︎ 査読について：[「査読」の見える化（JpGU PEPS Editors’ Blog, 2017）↗](https://pepsjpgu.blogspot.com/2017/07/blog-post.html){:target="_blank"}
 
 ## 査読を担当した学術誌
 
@@ -83,10 +84,8 @@ page_class: pubs
 
 | 学術誌 | 件数 |
 |:--|--:|
-| Geomorphology | 882 |
+| Geomorphology | 887 |
 | Progress in Earth and Planetary Science | 4 |
 | Natural Hazards and Earth System Sciences | 4 |
 | E-journal GEO | 1 |
-| **合計** | **891** |
-
-Geomorphology は2020年以降に担当した投稿論文の総数（査読に回さなかったものを含む）。
+| **合計** | **896** |

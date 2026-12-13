@@ -7,7 +7,8 @@ lang_dir: en
 page_class: pubs
 ---
 
-review and editorial history for journal articles and book chapters (cumulative counts as of December 2026); see also [Visualization of peer review records (PEPS Editors' Blog, 2017) ↗](https://pepsjpgu.blogspot.com/2017/07/visualization-of-peer-review-records.html){:target="_blank"} on recording and visualizing my own peer review history.
+review and editorial history for journal articles and book chapters (2006–2026.12.12)  
+▶︎ About peer review: [Visualization of peer review records (JpGU PEPS Editors’ Blog, 2017) ↗](https://pepsjpgu.blogspot.com/2017/07/visualization-of-peer-review-records.html){:target="_blank"}
 
 ## journals served as reviewer
 
@@ -83,10 +84,8 @@ review and editorial history for journal articles and book chapters (cumulative 
 
 | journal | count |
 |:--|--:|
-| Geomorphology | 882 |
+| Geomorphology | 887 |
 | Progress in Earth and Planetary Science | 4 |
 | Natural Hazards and Earth System Sciences | 4 |
 | E-journal GEO | 1 |
-| **Total** | **891** |
-
-For Geomorphology, the count is the total number of submissions handled since 2020, including those not sent out for review.
+| **Total** | **896** |
