@@ -77,6 +77,10 @@ I work on UAS-borne LIDAR surveys and on multi-temporal analysis that compares d
 
 ## Desktop laser scanning {#desktop}
 
+![](/assets/img/gravel-original.jpg)
+
+![](/assets/img/gravel-3d.jpg)
+
 Hayakawa, Y., Oguchi, T. (2005.07) Evaluation of gravel sphericity and roundness based on surface-area measurement with a laser scanner. Computers & Geosciences, 31 (6), 735-741. [doi:10.1016/j.cageo.2005.01.004](http://dx.doi.org/10.1016/j.cageo.2005.01.004)
 
 ## Data infrastructure {#data}

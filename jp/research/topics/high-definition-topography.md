@@ -78,6 +78,10 @@ UAS搭載のLIDARによる計測と、異なる時期の計測データを比較
 
 ## desktop laser scanning / 卓上レーザ計測 {#desktop}
 
+![](/assets/img/gravel-original.jpg)
+
+![](/assets/img/gravel-3d.jpg)
+
 Hayakawa, Y., Oguchi, T. (2005.07) Evaluation of gravel sphericity and roundness based on surface-area measurement with a laser scanner. Computers & Geosciences, 31 (6), 735-741. [doi:10.1016/j.cageo.2005.01.004](http://dx.doi.org/10.1016/j.cageo.2005.01.004)
 
 ## data infrastructure / データ基盤 {#data}
