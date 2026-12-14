@@ -164,7 +164,9 @@
     'open access @huscap': ['icon-huscap.svg', 'Open Access HUSCAP']
   };
   Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
-    var def = icons[a.textContent.replace(/\s+/g, ' ').trim().toLowerCase()];
+    var key = a.textContent.replace(/\s+/g, ' ').trim().toLowerCase();
+    if (/^open access\s*@\s*husc[au]p$/.test(key)) key = 'open access @huscap';
+    var def = icons[key];
     if (!def || a.querySelector('img')) return;
     var p = a.previousSibling, n = a.nextSibling;
     if (p && p.nodeType === 3) p.textContent = p.textContent.replace(/\[\s*$/, '');
