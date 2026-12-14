@@ -149,6 +149,27 @@
   flush();
 })();
 </script>
+<script>
+/* "[blog]" links (to the lab blog) are shown as the green "blog" icon, without the surrounding brackets; they open in a new window. */
+(function () {
+  var main = document.getElementById('container');
+  if (!main) return;
+  var st = document.createElement('style');
+  st.textContent = 'a.blogicon::after{content:none!important}img.blogicon{height:1.2em;width:auto;vertical-align:-0.25em;margin:0 .15em;border:0;border-radius:0}';
+  document.head.appendChild(st);
+  var src = "{{ '/assets/img/icon-blog.svg' | relative_url }}";
+  Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
+    if (a.textContent.trim().toLowerCase() !== 'blog' || a.querySelector('img')) return;
+    var p = a.previousSibling, n = a.nextSibling;
+    if (p && p.nodeType === 3) p.textContent = p.textContent.replace(/\[\s*$/, '');
+    if (n && n.nodeType === 3) n.textContent = n.textContent.replace(/^\s*\]/, '');
+    a.textContent = '';
+    var i = document.createElement('img'); i.src = src; i.alt = 'blog'; i.className = 'blogicon';
+    a.appendChild(i); a.classList.add('blogicon');
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+  });
+})();
+</script>
 {% if page.page_class == 'pubs' %}
 <script>
 /* Publications: numbers are generated here. Within each H2 group the top (newest) entry gets the largest number, the bottom one gets 1.
