@@ -35,9 +35,10 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 - project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/)
 - lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/)
+- - x/twitter: [hykwaaaa](https://x.com/hykwaaaa)
 
 ## contact
 
-060-0810 札幌市北区北10条西5丁目 北海道大学 地球環境科学研究院<br>
-N10W5 Kita-ku, Sapporo, Hokkaido 060-0810, Japan<br>
+060-0810 札幌市北区北10条西5丁目 北海道大学 地球環境科学研究院. [地図・連絡先 &raquo;]({{ '/jp/about/contact/' | relative_url }})<br>
+N10W5 Kita-ku, Sapporo, Hokkaido 060-0810, Japan. 
 [map and contact form &raquo;]({{ '/en/about/contact/' | relative_url }})
