@@ -33,10 +33,18 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 ## updates
 
-- note: [https://note.com/yshayakawa](https://note.com/yshayakawa){:target="_blank" rel="noopener"}
-- lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/){:target="_blank" rel="noopener"}
-- project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/){:target="_blank" rel="noopener"}
-- x/twitter: [hykwaaaa](https://x.com/hykwaaaa){:target="_blank" rel="noopener"}
+<style>
+.iconlist { list-style: none; padding-left: 0; }
+.iconlist li { margin: .55em 0; }
+.iconlist img.ico { width: 22px; height: 22px; vertical-align: middle; margin-right: .5em; border-radius: 4px; }
+.iconlist img.ico.round { border-radius: 50%; }
+</style>
+
+- <img class="ico" src="https://www.google.com/s2/favicons?domain=note.com&amp;sz=64" alt="" onerror="this.style.display='none'"> note: [https://note.com/yshayakawa](https://note.com/yshayakawa){:target="_blank" rel="noopener"}
+- <img class="ico" src="https://www.google.com/s2/favicons?domain=envgeo.ees.hokudai.ac.jp&amp;sz=64" alt="" onerror="this.style.display='none'"> lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/){:target="_blank" rel="noopener"}
+- <img class="ico" src="https://www.google.com/s2/favicons?domain=hdtopography.blogspot.com&amp;sz=64" alt="" onerror="this.style.display='none'"> project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/){:target="_blank" rel="noopener"}
+- <img class="ico round" src="https://unavatar.io/x/hykwaaaa" alt="" onerror="this.style.display='none'"> x/twitter: [hykwaaaa](https://x.com/hykwaaaa){:target="_blank" rel="noopener"}
+{: .iconlist}
 
 ## contact
 
