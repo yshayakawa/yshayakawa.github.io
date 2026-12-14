@@ -150,21 +150,27 @@
 })();
 </script>
 <script>
-/* "[blog]" links (to the lab blog) are shown as the green "blog" icon, without the surrounding brackets; they open in a new window. */
+/* "[blog]", "[プレスリリース]" and "[Open Access @HUSCAP]" links are shown as green icons, without the surrounding brackets; they open in a new window. */
 (function () {
   var main = document.getElementById('container');
   if (!main) return;
   var st = document.createElement('style');
   st.textContent = 'html body #container a.blogicon::after{content:none!important}html body #container a.blogicon img.blogicon{display:inline!important;height:1.15em!important;width:auto!important;max-width:none!important;vertical-align:-0.3em;margin:0 .15em;border:0;border-radius:0}';
   document.head.appendChild(st);
-  var src = "{{ '/assets/img/icon-blog.svg' | relative_url }}";
+  var base = "{{ '/assets/img/' | relative_url }}";
+  var icons = {
+    'blog': ['icon-blog.svg', 'blog'],
+    'プレスリリース': ['icon-press.svg', 'press release'],
+    'open access @huscap': ['icon-huscap.svg', 'Open Access HUSCAP']
+  };
   Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
-    if (a.textContent.trim().toLowerCase() !== 'blog' || a.querySelector('img')) return;
+    var def = icons[a.textContent.replace(/\s+/g, ' ').trim().toLowerCase()];
+    if (!def || a.querySelector('img')) return;
     var p = a.previousSibling, n = a.nextSibling;
     if (p && p.nodeType === 3) p.textContent = p.textContent.replace(/\[\s*$/, '');
     if (n && n.nodeType === 3) n.textContent = n.textContent.replace(/^\s*\]/, '');
     a.textContent = '';
-    var i = document.createElement('img'); i.src = src; i.alt = 'blog'; i.className = 'blogicon';
+    var i = document.createElement('img'); i.src = base + def[0]; i.alt = def[1]; i.className = 'blogicon';
     a.appendChild(i); a.classList.add('blogicon');
     a.target = '_blank'; a.rel = 'noopener noreferrer';
   });
