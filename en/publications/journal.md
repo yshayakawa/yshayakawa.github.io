@@ -157,7 +157,7 @@ page_class: pubs
 
 ### 2013
 
-- Nishiaki, Y., Guliyev, F., Kadowaki, S., Arimatsu, Y., Hayakawa, Y., Shimogama, K., Miki, T., Akashi, C., Arai, S, Salimbeyov, S. (2013.12) HaÄ± Elamxanlı Tepe: Excavations of the earliest Pottery Neolithic occupations on the Middle Kura, Azerbaijan, 2012. [Archäologische Mitteilungen aus Iran und Turan, Dietrich-Reimer-Verlag, 45](http://www.reimer-mann-verlag.de/controller.php?cmd=detail&titelnummer=630450&verlag=4), 1-25.
+- Nishiaki, Y., Guliyev, F., Kadowaki, S., Arimatsu, Y., Hayakawa, Y., Shimogama, K., Miki, T., Akashi, C., Arai, S, Salimbeyov, S. (2013.12) Hacı Elamxanlı Tepe: Excavations of the earliest Pottery Neolithic occupations on the Middle Kura, Azerbaijan, 2012. [Archäologische Mitteilungen aus Iran und Turan, Dietrich-Reimer-Verlag, 45](http://www.reimer-mann-verlag.de/controller.php?cmd=detail&titelnummer=630450&verlag=4), 1-25.
 - Zhang, W., Oguchi, T., Hayakawa, Y.S., Peng H. (2013.11) Morphometric Analyses of Danxia Landforms in Relation to Bedrock Geology: A Case of Mt. Danxia, Guangdong Province, China. The Open Geology Journal, 7, 54-62. [doi:10.2174/1874262901307010054](http://dx.doi.org/10.2174/1874262901307010054)
 - Hayakawa, Y.S. (2013.08) Stability analysis of cliff face around Kegon Falls in Nikko, eastern Japan: an implication to its erosional mechanisms. [International Journal of Geosciences](http://www.scirp.org/journal/PaperInformation.aspx?PaperID=36028), 4 (6A2), 8-16. [doi:10.4236/ijg.2013.46A2002](http://dx.doi.org/10.4236/ijg.2013.46A2002)
 - Oguchi, T., Wasklewicz, T., Hayakawa, Y.S. (2013.05) Remote data in fluvial geomorphology: characteristics and applications. In: Shroder, J. (ed.) Treatise in Geomorphology vol. 9: Fluvial Geomorphology. Academic Press, Elsevier, 711-729. [doi:10.1016/B978-0-12-374739-6.00262-1](http://dx.doi.org/10.1016/B978-0-12-374739-6.00262-1)
@@ -229,7 +229,7 @@ page_class: pubs
 - Hayakawa, Y.S. (2007) Construction of Digital Landform Dataset at Kaman-Kalehöyük: Method Improvement by Automated Data Collection of Laser Range Finder. Anatolian Archaeological Studies, 16, 169-176.
 - Hayakawa, Y.S., Kashima, K. (2006) Topographic map construction using a handheld laser range finder and GIS at Kaman-Kalehöyük and Kültepe. Anatolian Archaeological Studies, 15, 191-195.
 - Hayakawa, Y., Aoki, H., Matsukura, Y. (2004) Evaluation of recession rates of Kaminari Falls in the upper Matsukawa River, Takayama Village, Nagano Prefecture. Annual Report of Institute of Geoscience, University of Tsukuba, 30, 21-25.
-- 小口 高, 斎藤亨治, 橋本亜希子, 早川裕一, 山田真之 (2004) 堆積勾配の普遍的ギャップの提唱と扇端における河床勾配の急変との関係. 埼玉大学教育学部地理学研究報告, 24, 74-78.
+- 小口 高, 斉藤亨治, 橋本亜希子, 早川裕一, 山田真之 (2004) 堆積勾配の普遍的ギャップの提唱と扇端における河床勾配の急変との関係. 埼玉大学教育学部地理学研究報告, 24, 74-78.
 - Hayakawa, Y., Lin, Z., Oguchi, T., Suzuki, Y. (2004) Watershed analysis in Geomorphology. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 19-29.
 - 早川裕一, 小口 高 (2004) DEMを活用した河床遷急区間の自動抽出―関東～中部日本の山地河川を例として―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 71-76.
 - 橋本亜希子, 小口 高, 早川裕一, 林 舟, 斉藤亨治 (2004) 扇状地の末端における地形勾配の変化―DEMを用いた検討―. 平成13～15年度科学研究費補助金（基盤(C)）研究成果報告書「高解像度DEMを用いた後氷期開析前線の自動抽出と地形発達史への応用」（課題番号 13680100，研究代表者 小口 高）, 129-134.
