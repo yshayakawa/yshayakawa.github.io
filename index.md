@@ -33,10 +33,10 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 ## updates
 
-- project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/)
-- lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/)
-- note: [https://note.com/yshayakawa](https://note.com/yshayakawa)
-- x/twitter: [hykwaaaa](https://x.com/hykwaaaa)
+- note: [https://note.com/yshayakawa](https://note.com/yshayakawa){:target="_blank" rel="noopener"}
+- lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/){:target="_blank" rel="noopener"}
+- project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/){:target="_blank" rel="noopener"}
+- x/twitter: [hykwaaaa](https://x.com/hykwaaaa){:target="_blank" rel="noopener"}
 
 ## contact
 
