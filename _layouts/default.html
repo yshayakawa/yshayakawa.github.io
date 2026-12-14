@@ -155,7 +155,7 @@
   var main = document.getElementById('container');
   if (!main) return;
   var st = document.createElement('style');
-  st.textContent = 'html body #container a.blogicon::after{content:none!important}html body #container a.blogicon img.blogicon{display:inline!important;height:1.4em!important;width:auto!important;max-width:none!important;vertical-align:-0.4em;margin:0 .15em;border:0;border-radius:0}';
+  st.textContent = 'html body #container a.blogicon::after{content:none!important}html body #container a.blogicon img.blogicon{display:inline!important;height:1.15em!important;width:auto!important;max-width:none!important;vertical-align:-0.3em;margin:0 .15em;border:0;border-radius:0}';
   document.head.appendChild(st);
   var src = "{{ '/assets/img/icon-blog.svg' | relative_url }}";
   Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
