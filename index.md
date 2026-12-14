@@ -35,6 +35,7 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 - project blog: [hdtopography.blogspot.com](http://hdtopography.blogspot.com/)
 - lab blog: [https://envgeo.ees.hokudai.ac.jp/posts/](https://envgeo.ees.hokudai.ac.jp/posts/)
+- note: [https://note.com/yshayakawa](https://note.com/yshayakawa)
 - x/twitter: [hykwaaaa](https://x.com/hykwaaaa)
 
 ## contact
