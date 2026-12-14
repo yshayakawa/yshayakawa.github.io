@@ -38,4 +38,6 @@ Geomorphology, Geoarchaeology and Geospatial Information Analysis &ndash; variou
 
 ## contact
 
-060-0810 札幌市北区北
+060-0810 札幌市北区北10条西5丁目 北海道大学 地球環境科学研究院<br>
+N10W5 Kita-ku, Sapporo, Hokkaido 060-0810, Japan<br>
+[map and contact form &raquo;]({{ '/en/about/contact/' | relative_url }})
