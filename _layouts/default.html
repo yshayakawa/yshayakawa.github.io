@@ -102,6 +102,18 @@
 })();
 </script>
 <script>
+/* Publication pages: every DOI link opens in a new window. */
+(function () {
+  var main = document.getElementById('container');
+  if (!main || !main.classList.contains('pubs')) return;
+  Array.prototype.forEach.call(main.querySelectorAll('a[href]'), function (a) {
+    if (/^https?:\/\/(dx\.)?doi\.org\//i.test(a.getAttribute('href'))) {
+      a.target = '_blank'; a.rel = 'noopener noreferrer';
+    }
+  });
+})();
+</script>
+<script>
 /* Topic pages: consecutive images / videos are gathered into a tile grid, caption under each tile. */
 (function () {
   var main = document.getElementById('container');
