@@ -11,6 +11,7 @@ page_class: pubs
 
 ### 受理済・印刷中
 
+- 早川裕弌・伊藤隆介 (in press) 高精細3次元情報を用いた遺跡と地形の可視化と可触化：アート展示によるアウトリーチの試み. 地理学論集.
 - Hayakawa, Y.S., Iizuka, K., Kasai, M., Oguchi, T., Micu, M., Dragut, L. (in press) Multi-platform 3D topographic measurements of a landslide in Muscel catchment, Buzau Subcarpathians, Romania toward repeated survey-based monitoring. International Journal of Erosion Control Engineering.
 
 ### 2027
