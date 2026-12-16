@@ -11,6 +11,7 @@ page_class: pubs
 
 ### in press
 
+- Hayakawa, Y.S., Ito, R. (in press) Visualization and tactilization of archaeological sites and landforms using high-definition 3D data: An outreach activity through art exhibitions. Geographical Studies. (in Japanese with English abstract)
 - Hayakawa, Y.S., Iizuka, K., Kasai, M., Oguchi, T., Micu, M., Dragut, L. (in press) Multi-platform 3D topographic measurements of a landslide in Muscel catchment, Buzau Subcarpathians, Romania toward repeated survey-based monitoring. International Journal of Erosion Control Engineering.
 
 ### 2027
