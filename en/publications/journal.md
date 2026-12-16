@@ -16,7 +16,7 @@ page_class: pubs
 
 ### 2027
 
-- Imaizumi, F., Hayakawa, Y. S., Tagliaferri, A., Matsuoka, N., Stoffel, M. (2027.02) Climate impacts on debris flow activity in a humid cold region: Mt. Rishiri, northern Japan, Geomorphology, 518, 110615. [https://doi.org/10.1016/j.geomorph.2026.110615](https://doi.org/10.1016/j.geomorph.2026.110615) [[tentative access](https://authors.elsevier.com/c/1oAIr,3sl46hzh)]
+- Imaizumi, F., Hayakawa, Y. S., Tagliaferri, A., Matsuoka, N., Stoffel, M. (2027.02) Climate impacts on debris flow activity in a humid cold region: Mt. Rishiri, northern Japan, Geomorphology, 518, 110615. [https://doi.org/10.1016/j.geomorph.2026.110615](https://doi.org/10.1016/j.geomorph.2026.110615) [[tentative access](https://authors.elsevier.com/c/1oAIr,3sl46hzh)] [[blog](https://envgeo.ees.hokudai.ac.jp/2026/11/26/rishiri-debris-flow-geomor/)]
 
 ### 2026
 
