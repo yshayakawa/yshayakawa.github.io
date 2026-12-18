@@ -8,6 +8,10 @@ lang_dir: jp
 
 レーザ測量（LIDAR）・SfM多視点ステレオ写真測量・小型無人航空機（UAS）などにより、mm〜cm単位の解像度で地形を測る手法の開発と適用を進めている。2010年頃の地上レーザ測量から、小型UASとSfM、近年のUAS-LIDAR・モバイル/スマートフォンLIDARまで、道具の変化とともに対象を広げ、地形変化の検出と土砂移動の計測を進めてきた。また、可視化・可触化に優れた3Dデータを、[教育・アウトリーチ]({{ '/jp/research/topics/education-outreach/' | relative_url }})にも展開している
 
+<div class="extcallout" markdown="1">
+高精細地形のプロジェクト：[HDT（High-Definition Topography）プロジェクト](https://www.hdtopography.org/)
+</div>
+
 ### 総説・解説 / Reviews
 
 - Oguchi, T., Wasklewicz, T., Hayakawa, Y.S. (2022.03) Remote data in fluvial geomorphology: characteristics and applications. In: Shroder, J. (ed.) Treatise on Geomorphology (Second Edition) Volume 6.2: Fluvial Geomorphology Part II. Academic Press, Elsevier, 1116-1142. [https://doi.org/10.1016/B978-0-12-818234-5.00103-6](https://doi.org/10.1016/B978-0-12-818234-5.00103-6)
