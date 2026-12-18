@@ -24,3 +24,7 @@ html body #container .figtile img { width: 100%; aspect-ratio: 3 / 2; object-fit
 .figtile figcaption { font-size: .82em; line-height: 1.5; color: #555; margin-top: 6px; overflow-wrap: anywhere; }
 html body #container.topicpage .figtile a.extlink::after { content: none; }
 @media (max-width: 640px) { .figgrid { grid-template-columns: repeat(2, 1fr); gap: 14px 10px; } }
+
+/* Callout for a key external link at the top of a topic section */
+html body #container.topicpage .extcallout { margin: 1em 0 1.2em; padding: .55em .9em; border-left: 4px solid #f71c54; background: #fdf0f3; border-radius: 0 6px 6px 0; font-weight: bold; }
+html body #container.topicpage .extcallout p { margin: 0; }
