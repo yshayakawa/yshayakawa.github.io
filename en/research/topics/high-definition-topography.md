@@ -8,6 +8,10 @@ lang_dir: en
 
 I develop and apply methods for measuring topography at centimetre to few-centimetre resolution with laser scanning, SfM photogrammetry and UAS-LIDAR. Starting with terrestrial laser scanning around 2008, and moving through small UAS with SfM to recent UAS-LIDAR, mobile LIDAR and smartphone LIDAR, I have broadened the targets along with the tools, detecting topographic change and measuring sediment movement. Educational and outreach uses of these data are described in [Education and outreach]({{ '/en/education/outreach/' | relative_url }}).
 
+<div class="extcallout" markdown="1">
+High-definition topography project: [HDT (High-Definition Topography) Project](https://www.hdtopography.org/)
+</div>
+
 ### Reviews
 
 - Oguchi, T., Wasklewicz, T., Hayakawa, Y.S. (2022.03) Remote data in fluvial geomorphology: characteristics and applications. In: Shroder, J. (ed.) Treatise on Geomorphology (Second Edition) Volume 6.2: Fluvial Geomorphology Part II. Academic Press, Elsevier, 1116-1142. [https://doi.org/10.1016/B978-0-12-818234-5.00103-6](https://doi.org/10.1016/B978-0-12-818234-5.00103-6)
