@@ -6,6 +6,8 @@ lang: en
 lang_dir: en
 ---
 
+<img class="profile-icon" src="{{ '/assets/img/profile-icon-en.jpg' | relative_url }}" alt="Yuichi S. Hayakawa" width="130" height="130" style="width:130px;height:130px;border-radius:50%;object-fit:cover;display:block;margin:0.2em 0 1em;">
+
 Associate Professor at [Environmental Geography](https://envgeo.ees.hokudai.ac.jp/), [Division of Integrated Environmental Science](https://www.ees.hokudai.ac.jp/kigaku/?page_id=47), [Faculty of Environmental Earth Science](https://www.ees.hokudai.ac.jp/?page_id=4726&lang=en), [Hokkaido University](https://www.global.hokudai.ac.jp/)
 
 Editor-in-Chief for [Geomorphology](https://www.sciencedirect.com/journal/geomorphology)
