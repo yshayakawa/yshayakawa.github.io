@@ -6,7 +6,7 @@ lang: en
 lang_dir: en
 ---
 
-<img class="profile-icon" src="{{ '/assets/img/profile-icon-en.jpg' | relative_url }}" alt="Yuichi S. Hayakawa" width="130" height="130" style="width:130px;height:130px;border-radius:50%;object-fit:cover;display:block;margin:0.2em 0 1em;">
+<img class="profile-icon" src="{{ '/assets/img/profile-icon-en.jpg' | relative_url }}" alt="Yuichi S. Hayakawa" width="130" height="130" style="width:130px;height:130px;border-radius:50%;object-fit:cover;float:left;margin:0.2em 1.3em 0.6em 0;">
 
 Associate Professor at [Environmental Geography](https://envgeo.ees.hokudai.ac.jp/), [Division of Integrated Environmental Science](https://www.ees.hokudai.ac.jp/kigaku/?page_id=47), [Faculty of Environmental Earth Science](https://www.ees.hokudai.ac.jp/?page_id=4726&lang=en), [Hokkaido University](https://www.global.hokudai.ac.jp/)
 
@@ -27,7 +27,7 @@ visiting researcher at Center for Spatial Information Science, The University of
 <a href="https://twitter.com/hykwaaaa" target="_blank" rel="noopener noreferrer">Twitter</a>
 </div>
 
-<details class="abx" id="experience" data-kind="exp" markdown="1">
+<details class="abx" id="experience" data-kind="exp" style="clear:both;" markdown="1">
 <summary>career / education</summary>
 
 ### professional experience
